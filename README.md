@@ -2,13 +2,14 @@
 
 <p align="center">
   <a href="https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib"><img src="https://img.shields.io/badge/Direct%20Download-EeveeSpotify.dylib-1ED760?style=flat-square" alt="Download dylib" /></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Changelog-Update%20History-purple?style=flat-square" alt="Changelog" /></a>
   <a href="https://github.com/jiqimaooo/EeveeSpotifyReincarnated"><img src="https://img.shields.io/badge/Main%20Repo-EeveeSpotifyReincarnated-black?style=flat-square" alt="Main Repo" /></a>
   <a href="https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest"><img src="https://img.shields.io/badge/Stable-Latest%20Release-blue?style=flat-square" alt="Stable Release" /></a>
   <a href="https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues"><img src="https://img.shields.io/badge/Feedback-Issues-orange?style=flat-square" alt="Feedback" /></a>
 </p>
 
 <p align="center">
-  <a href="#当前在线测试包">当前版本</a> · <a href="#如何一起参与测试零重装-ipa-热更新">如何测试</a> · <a href="#第二步配置-ios-快捷指令2-秒一键热更新">快捷指令教程</a> · <a href="#反馈问题">问题反馈</a> · <a href="#english-guide">English</a>
+  <a href="#当前在线测试包">当前版本</a> · <a href="#最近更新记录">更新记录</a> · <a href="CHANGELOG.md">完整 Changelog</a> · <a href="#如何一起参与测试零重装-ipa-热更新">如何测试</a> · <a href="#第二步配置-ios-快捷指令2-秒一键热更新">快捷指令教程</a> · <a href="#english-guide">English</a>
 </p>
 
 > ⚡ **为什么来这里测试？**
@@ -22,12 +23,24 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-10 14:40:57` |
+| **构建时间** | `2026-12-10 14:47:01` |
 | **代码基线** | `d1f07d4+未提交测试改动` |
 | **SHA-256 校验** | `4c2cc881`（完整：`4c2cc8814773ee10212b4b85f71f4f6e187064ccab57d631317e110c199d064c`） |
 | **产物大小** | `4.99 MiB`（`5237504` bytes） |
-| **本次测试内容** | 修复浅色个人中心头部渐变、编辑按钮及空歌单黑色遮罩 |
+| **本次测试内容** | 修复浅色模式下个人中心顶部渐变硬断层、「编辑」按钮文字隐形及「没有歌单」黑色遮罩；统一浅色模式下搜索页顶部筛选标签胶囊背景与选中样式；根治浅色「跟随系统」冷启动闪黑背景问题；支持 LiveContainer 模块文件夹独立热更新（@loader_path 与同目录加载资源） |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
+
+---
+
+## 最近更新记录
+
+### `2026-12-10 14:47:01` · 校验 `4c2cc881` **（当前最新）**
+- 修复浅色模式下个人中心顶部渐变硬断层、「编辑」按钮文字隐形及「没有歌单」黑色遮罩
+- 统一浅色模式下搜索页顶部筛选标签胶囊背景与选中样式
+- 根治浅色「跟随系统」冷启动闪黑背景问题
+- 支持 LiveContainer 模块文件夹独立热更新（@loader_path 与同目录加载资源）
+
+> 📋 查看全部历史热更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
 ---
 
@@ -94,7 +107,7 @@
 ## English Guide
 
 > ⚡ **Fast-Track Dev Testing Channel** for [EeveeSpotifyReincarnated (jiqimaooo's Fork)](https://github.com/jiqimaooo/EeveeSpotifyReincarnated).
-> New UI fixes and tweaks are pushed here immediately as a standalone rootless `EeveeSpotify.dylib` before reaching stable releases. For daily stable use, grab the latest `.deb` from [Stable Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest).
+> New UI fixes and tweaks are pushed here immediately as a standalone rootless `EeveeSpotify.dylib` before reaching stable releases. See [**CHANGELOG.md**](CHANGELOG.md) for every hot-reload update's details. For daily stable use, grab the latest `.deb` from [Stable Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest).
 
 ### Zero-Reinstall Hot-Reload Setup (LiveContainer)
 1. Install a stock (unmodified) Spotify IPA in **LiveContainer** (no closed-source `.ipa` is distributed here).
@@ -116,5 +129,5 @@ Tap the Shortcut, wait 2–3 seconds for the notification, force-quit and relaun
 
 ## 免责与合规说明 / Disclaimer
 
-- 本仓库仅分发开源插件编译产物（`EeveeSpotify.dylib`）与构建元数据，**绝不托管或分发闭源 Spotify `.ipa`**。
+- 本仓库仅分发开源插件编译产物（`EeveeSpotify.dylib` / 一次性开源依赖 `InitDeps.zip`）与构建元数据，**绝不托管或分发闭源 Spotify `.ipa`**。
 - 本仓库仅用于开发测试与问题验证，不保证每个测试构建的长期稳定性；最终稳定发布请以 [EeveeSpotifyReincarnated Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases) 为准。
