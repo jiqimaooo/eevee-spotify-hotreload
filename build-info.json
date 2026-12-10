@@ -1,16 +1,15 @@
 {
-  "time": "2026-12-10 16:35:43",
+  "time": "2026-12-10 17:55:31",
   "baseline": "6bec9e3+未提交测试改动",
-  "sha256": "6fc84ae94f58743ee7995569fc60903576d74bdbc93295091e8a4be9dc092dcb",
-  "short_sha256": "6fc84ae9",
-  "size_bytes": 5289008,
-  "size_mib": "5.04",
-  "note": "深度优化首页滑动与切换底部 Tab 首帧流畅度：AdaptiveTheme 新增深色模式零遍历快路径、类标志位掩码与单帧拓扑表面缓存、色彩与尺寸廉价判断前置剪枝并消除冗余图标定时器；UserDefault 新增线程安全内存解码缓存消除每帧 JSONDecoder 开销；GlassTabBar 与 GlassDockCollapse 缓存原生 TabBar 查找、避免非通透底栏全窗口扫描与冗余布局刷新；GlassNowPlayingBar 移除每 0.35 秒全子树重扫并缓存连接按钮/进度条/对齐几何；关闭闲置通知监听探针并优化 HomeDeclutter/HomeGradient/PlaylistListPaint 滚动期遍历。",
+  "sha256": "e1df026c409eee5ee0a252396fcd576c5fb7907524546f24156ce365009a775b",
+  "short_sha256": "e1df026c",
+  "size_bytes": 5305616,
+  "size_mib": "5.06",
+  "note": "修复浅色模式下首页头像右侧筛选按钮点击后变白问题：切为绿底或取消模糊时自动撤回残留的浅色玻璃/白灰 contentView 覆盖层；排除 Spotify 亮绿强调色被误判为深色保护背景导致的白字还原；放宽窄芯片/32pt 清除按钮尺寸识别防止映射纯白或隐身；新增 UIButton.setConfiguration: 拦截与点击切态后芯片子视图轻量重同步。",
   "changes": [
-    "深度优化首页滑动与切换底部 Tab 首帧流畅度：AdaptiveTheme 新增深色模式零遍历快路径、类标志位掩码与单帧拓扑表面缓存、色彩与尺寸廉价判断前置剪枝并消除冗余图标定时器",
-    "UserDefault 新增线程安全内存解码缓存消除每帧 JSONDecoder 开销",
-    "GlassTabBar 与 GlassDockCollapse 缓存原生 TabBar 查找、避免非通透底栏全窗口扫描与冗余布局刷新",
-    "GlassNowPlayingBar 移除每 0.35 秒全子树重扫并缓存连接按钮/进度条/对齐几何",
-    "关闭闲置通知监听探针并优化 HomeDeclutter/HomeGradient/PlaylistListPaint 滚动期遍历。"
+    "修复浅色模式下首页头像右侧筛选按钮点击后变白问题：切为绿底或取消模糊时自动撤回残留的浅色玻璃/白灰 contentView 覆盖层",
+    "排除 Spotify 亮绿强调色被误判为深色保护背景导致的白字还原",
+    "放宽窄芯片/32pt 清除按钮尺寸识别防止映射纯白或隐身",
+    "新增 UIButton.setConfiguration: 拦截与点击切态后芯片子视图轻量重同步。"
   ]
 }
