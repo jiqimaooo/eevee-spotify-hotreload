@@ -5,7 +5,19 @@
 
 ---
 
-## 2026-12-10 14:58:38 · `4c2cc881` `最新 / Latest`
+## 2026-12-10 16:35:43 · `6fc84ae9` `最新 / Latest`
+
+- **代码基线**：`6bec9e3+未提交测试改动`
+- **产物大小**：`5.04 MiB`（`5289008` bytes）
+- **SHA-256**：`6fc84ae94f58743ee7995569fc60903576d74bdbc93295091e8a4be9dc092dcb`
+- **改动说明**：
+  - 深度优化首页滑动与切换底部 Tab 首帧流畅度：AdaptiveTheme 新增深色模式零遍历快路径、类标志位掩码与单帧拓扑表面缓存、色彩与尺寸廉价判断前置剪枝并消除冗余图标定时器
+  - UserDefault 新增线程安全内存解码缓存消除每帧 JSONDecoder 开销
+  - GlassTabBar 与 GlassDockCollapse 缓存原生 TabBar 查找、避免非通透底栏全窗口扫描与冗余布局刷新
+  - GlassNowPlayingBar 移除每 0.35 秒全子树重扫并缓存连接按钮/进度条/对齐几何
+  - 关闭闲置通知监听探针并优化 HomeDeclutter/HomeGradient/PlaylistListPaint 滚动期遍历。
+
+## 2026-12-10 14:58:38 · `4c2cc881`
 
 - **代码基线**：`d1f07d4+未提交测试改动`
 - **产物大小**：`4.99 MiB`（`5237504` bytes）
