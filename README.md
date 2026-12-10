@@ -23,7 +23,7 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-10 14:47:01` |
+| **构建时间** | `2026-12-10 14:58:38` |
 | **代码基线** | `d1f07d4+未提交测试改动` |
 | **SHA-256 校验** | `4c2cc881`（完整：`4c2cc8814773ee10212b4b85f71f4f6e187064ccab57d631317e110c199d064c`） |
 | **产物大小** | `4.99 MiB`（`5237504` bytes） |
@@ -34,7 +34,7 @@
 
 ## 最近更新记录
 
-### `2026-12-10 14:47:01` · 校验 `4c2cc881` **（当前最新）**
+### `2026-12-10 14:58:38` · 校验 `4c2cc881` **（当前最新）**
 - 修复浅色模式下个人中心顶部渐变硬断层、「编辑」按钮文字隐形及「没有歌单」黑色遮罩
 - 统一浅色模式下搜索页顶部筛选标签胶囊背景与选中样式
 - 根治浅色「跟随系统」冷启动闪黑背景问题
@@ -69,23 +69,23 @@
 
 为了彻底避开 GitHub 匿名 API 限流（免 Token）与 CDN 旧缓存，本仓库使用固定滚动 Release（`latest`）直链 + `?t=<随机数>` 实时穿透缓存。
 
-在手机打开自带「快捷指令」App，新建一个快捷指令（可改名为 **「热更新」** 并添加到主屏幕），按顺序添加 **4 个动作**（无需任何 Token、请求头或 JSON 解析）：
+在手机打开自带「快捷指令」App，新建一个快捷指令（可改名为 **「热更新」** 并添加到主屏幕），按下面顺序添加动作（**务必先存完 `.dylib` 再拉 `build-info.txt`**，顺着默认连线绝不会误把文本存成 dylib）：
 
 1. **随机数字**
    - 范围填 `1` 到 `999999`（用于拼接 `?t=` 实时穿透缓存，确保 0 秒拉到最新一版）
-2. **获取 URL 内容**（下载最新动态库）
+2. **获取 URL 内容**（先下载最新动态库）
    - URL 填：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=` + 点下方变量选择 **【第 1 步的随机数字】**
-3. **获取 URL 内容**（可选，拉取本次构建说明方便弹窗核对版本）
-   - URL 填：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt?t=` + 选择 **【第 1 步的随机数字】**
-4. **如果**（安全防呆，防止网络异常时把报错页覆盖进目录）
+3. **如果**（安全防呆，默认自动连接第 2 步的 `.dylib`）
    - 点击第 2 步输出的 `URL 的内容` → 属性选择 **文件大小** → 条件选 **大于** → 填 `1000` `KB`
    - **如果成立**：
-     - **存储文件**：保存 **第 2 步的 `URL 的内容`**
-       - 关闭 **「询问存储位置」**
-       - 存储位置选择 `我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`
-       - 子路径填写 `EeveeSpotify.dylib`
-       - 打开 **「覆盖现有文件」**
-     - **显示通知**：内容填入 **【第 3 步的 URL 的内容】**（运行完就能直接看到最新构建时间、校验码和改动说明）
+     1. **存储文件**：保存 **第 2 步的 `URL 的内容`**（确保选的是 `.dylib` 那一步！）
+        - 关闭 **「询问存储位置」**
+        - 存储位置选择 `我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`
+        - 子路径填写 `EeveeSpotify.dylib`
+        - 打开 **「覆盖现有文件」**
+     2. **获取 URL 内容**（可选，存完 `.dylib` 后再拉取构建说明）：
+        - URL 填：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt?t=` + 选择 **【第 1 步的随机数字】**
+     3. **显示通知**：自动连接上一步的 `URL 的内容`（弹出最新构建时间、校验码和改动说明）
    - **否则**：
      - **显示提醒**：`下载失败（文件大小异常），请检查网络后重试`
 
@@ -114,13 +114,13 @@
 2. Create folder `On My iPhone / LiveContainer / Tweaks / EeveeSpotify/`, download and unzip the one-time open-source runtime bundle [**InitDeps.zip**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) (1.9 MB — contains `EeveeSwiftProtobuf.framework`, `Orion.framework`, `EeveeSpotify.bundle`, and `KaraokeBackgroundShader.metallib`) directly into that folder. The test `.dylib` ships with `@loader_path` RPATH and loads `.bundle` / `.metallib` directly from its own directory.
 3. In LiveContainer, assign the `EeveeSpotify` tweak folder to your test Spotify app.
 
-### 4-Step iOS Shortcut (No Token · No API Rate Limit · Zero Stale Cache)
+### iOS Shortcut Setup (No Token · No API Rate Limit · Zero Stale Cache)
 1. **Random Number**: between `1` and `999999`.
-2. **Get Contents of URL**: `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=` + `[Random Number]`.
-3. **Get Contents of URL** *(optional, for build info notification)*: `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt?t=` + `[Random Number]`.
-4. **If** `[Step 2 Contents]` → **File Size** is greater than `1000 KB`:
+2. **Get Contents of URL** *(download dylib first)*: `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=` + `[Random Number]`.
+3. **If** `[Step 2 Contents]` → **File Size** is greater than `1000 KB`:
    - **Save File**: save `[Step 2 Contents]` to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`, Subpath `EeveeSpotify.dylib`, **Ask Where to Save = OFF**, **Overwrite If File Exists = ON**.
-   - **Show Notification**: `[Step 3 Contents]`.
+   - **Get Contents of URL** *(optional, fetch build info AFTER saving the dylib so Shortcuts never saves the text file by mistake)*: `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt?t=` + `[Random Number]`.
+   - **Show Notification**: `[Build Info Contents]`.
    - **Otherwise**: **Show Alert** `Download failed, please check your network.`
 
 Tap the Shortcut, wait 2–3 seconds for the notification, force-quit and relaunch Spotify to test the latest build immediately. Please report findings with screenshots and the build SHA at [Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues).
