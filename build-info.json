@@ -1,16 +1,15 @@
 {
-  "time": "2026-12-11 18:32:37",
+  "time": "2026-12-11 18:43:09",
   "baseline": "cae4b76+未提交测试改动",
-  "sha256": "879d3fe429d9145b9296bd2a9a16ee57c7bb0322fc2d09a24425ce324bc92e47",
-  "short_sha256": "879d3fe4",
-  "size_bytes": 5410720,
-  "size_mib": "5.16",
-  "note": ":1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）；新增多 Pass Metal 专辑封面旋转流光背景、两级 Kawase 柔化、防色带抖动与切歌自动交叉淡入；全新 120Hz 原生 UIKit 弹簧级联滚轮、动态景深模糊、CoreText 羽化逐字扫光/微浮起/长音辉光与 CJK 完美折行；支持 SpicyLyrics 对唱左右分栏、括号伴唱展开、间奏三点呼吸与音译开关；新增顶部跑马灯迷你头栏、底部可拖动进度条/真播控/点击歌词跳转/AirPlay 与接管原生全屏歌词入口",
+  "sha256": "da656e161c364e65caceb68e4bd810d034a03c97c2fdf08c84c6d230fcdccab2",
+  "short_sha256": "da656e16",
+  "size_bytes": 5377552,
+  "size_mib": "5.13",
+  "note": "Apple Music 歌词页 v2 精修（极简纯歌词版）：彻底移除顶部封面歌名与底部全部播控/按钮，暂时隐藏翻译与拼音只留纯净歌词；用公开 API CIGaussianBlur 透明离屏纹理替代私有 CAFilter 彻底根治非当前行黑底块 Bug；严格物理约束歌词画布在顶栏下方绝不撞车；重构 Metal 空间分区域彩团流光背景告别灰雾",
   "changes": [
-    ":1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）",
-    "新增多 Pass Metal 专辑封面旋转流光背景、两级 Kawase 柔化、防色带抖动与切歌自动交叉淡入",
-    "全新 120Hz 原生 UIKit 弹簧级联滚轮、动态景深模糊、CoreText 羽化逐字扫光/微浮起/长音辉光与 CJK 完美折行",
-    "支持 SpicyLyrics 对唱左右分栏、括号伴唱展开、间奏三点呼吸与音译开关",
-    "新增顶部跑马灯迷你头栏、底部可拖动进度条/真播控/点击歌词跳转/AirPlay 与接管原生全屏歌词入口"
+    "Apple Music 歌词页 v2 精修（极简纯歌词版）：彻底移除顶部封面歌名与底部全部播控/按钮，暂时隐藏翻译与拼音只留纯净歌词",
+    "用公开 API CIGaussianBlur 透明离屏纹理替代私有 CAFilter 彻底根治非当前行黑底块 Bug",
+    "严格物理约束歌词画布在顶栏下方绝不撞车",
+    "重构 Metal 空间分区域彩团流光背景告别灰雾"
   ]
 }
