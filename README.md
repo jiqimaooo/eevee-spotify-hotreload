@@ -23,18 +23,18 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 19:16:15` |
+| **构建时间** | `2026-12-11 19:21:23` |
 | **代码基线** | `cae4b76+未提交测试改动` |
 | **SHA-256 校验** | `a9258653`（完整：`a9258653f387d5b3bb3c99a27898710dee37e1d3091ae873a60b29e0b8486462`） |
 | **产物大小** | `5.15 MiB`（`5395088` bytes） |
 | **本次测试内容** | Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底 |
-| **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
+| **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 19:16:15` · 校验 `a9258653` **（当前最新）**
+### `2026-12-11 19:21:23` · 校验 `a9258653` **（当前最新）**
 - Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏
 - ）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底
 
