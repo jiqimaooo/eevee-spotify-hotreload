@@ -1,13 +1,13 @@
 {
-  "time": "2026-12-11 19:21:23",
+  "time": "2026-12-11 19:53:28",
   "baseline": "cae4b76+未提交测试改动",
   "sha256": "a9258653f387d5b3bb3c99a27898710dee37e1d3091ae873a60b29e0b8486462",
   "short_sha256": "a9258653",
   "size_bytes": 5395088,
   "size_mib": "5.15",
-  "note": "Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底",
+  "note": "Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底",
   "changes": [
-    "Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏",
-    "）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底"
+    "Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏",
+    "新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底"
   ]
 }

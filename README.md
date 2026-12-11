@@ -23,20 +23,20 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 19:21:23` |
+| **构建时间** | `2026-12-11 19:53:28` |
 | **代码基线** | `cae4b76+未提交测试改动` |
 | **SHA-256 校验** | `a9258653`（完整：`a9258653f387d5b3bb3c99a27898710dee37e1d3091ae873a60b29e0b8486462`） |
 | **产物大小** | `5.15 MiB`（`5395088` bytes） |
-| **本次测试内容** | Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底 |
-| **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
+| **本次测试内容** | Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底 |
+| **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [一键导入快捷指令 (.shortcut)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 19:21:23` · 校验 `a9258653` **（当前最新）**
-- Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏
-- ）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底
+### `2026-12-11 19:53:28` · 校验 `a9258653` **（当前最新）**
+- Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏
+- 新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
@@ -63,32 +63,46 @@
 
 ---
 
-### 第二步：配置 iOS 快捷指令（2 秒一键热更新）
+### 第二步：配置 iOS 快捷指令（智能版本检测 + SHA-256 校验 · 2 秒一键热更新）
 
-为了彻底避开 GitHub 匿名 API 限流（免 Token）与 CDN 旧缓存，本仓库使用固定滚动 Release（`latest`）直链 + `?t=<随机数>` 实时穿透缓存。
+为了彻底避开 GitHub 匿名 API 限流（免 Token）与 CDN 旧缓存，本仓库使用固定滚动 Release（`latest`）直链 + `?t=<随机数>` 实时穿透缓存；每次运行先拉取不到 1 KB 的 `build-info.json` 与手机本地 `EeveeSpotify.dylib` 的真实 **SHA-256** 比对——**有新包才弹窗显示改动并询问更新，已是最新直接提示退出不浪费流量；下载后还会二次校验 SHA-256，确认无损才覆盖写入**。
 
-在手机打开自带「快捷指令」App，新建一个快捷指令（可改名为 **「热更新」** 并添加到主屏幕），按下面顺序添加动作（**务必先存完 `.dylib` 再拉 `build-info.txt`**，顺着默认连线绝不会误把文本存成 dylib）：
+#### 方式一：一键导入现成签名快捷指令（推荐）
+1. 在 iPhone Safari 中点击下载 [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut)，点开直接「添加快捷指令」；
+2. 打开该快捷指令编辑，仅需把下面 **2 处文件夹位置** 点选成 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`** 即可一劳永逸：
+   - 中段：`从路径 EeveeSpotify.dylib 获取 [文件夹] 中的文件`
+   - 末尾：`将 URL 的内容 存储到 [文件夹]`（子路径 `EeveeSpotify.dylib`）
 
-1. **随机数字**
-   - 范围填 `1` 到 `999999`（用于拼接 `?t=` 实时穿透缓存，确保 0 秒拉到最新一版）
-2. **获取 URL 内容**（先下载最新动态库）
-   - URL 填：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=` + 点下方变量选择 **【第 1 步的随机数字】**
-3. **如果**（安全防呆，默认自动连接第 2 步的 `.dylib`）
-   - 点击第 2 步输出的 `URL 的内容` → 属性选择 **文件大小** → 条件选 **大于** → 填 `1000` `KB`
-   - **如果成立**：
-     1. **存储文件**：保存 **第 2 步的 `URL 的内容`**（确保选的是 `.dylib` 那一步！）
-        - 关闭 **「询问存储位置」**
-        - 存储位置选择 `我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`
-        - 子路径填写 `EeveeSpotify.dylib`
-        - 打开 **「覆盖现有文件」**
-     2. **获取 URL 内容**（可选，存完 `.dylib` 后再拉取构建说明）：
-        - URL 填：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt?t=` + 选择 **【第 1 步的随机数字】**
-     3. **显示通知**：自动连接上一步的 `URL 的内容`（弹出最新构建时间、校验码和改动说明）
-   - **否则**：
-     - **显示提醒**：`下载失败（文件大小异常），请检查网络后重试`
+#### 方式二：手动新建快捷指令（完整动作清单）
+在手机「快捷指令」App 新建快捷指令（可改名为 **「热更新」** 并添加到主屏幕），按顺序添加：
+
+1. **随机数字**：范围 `1` 到 `999999`（拼接 `?t=` 穿透缓存）
+2. **获取 URL 内容**（先拉取不到 1 KB 的版本元数据）：
+   - URL：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json?t=` + 【第 1 步 随机数】
+3. **从输入获取文本**：输入选【第 2 步 URL 的内容】*（必须：GitHub Release 响应头为 `application/octet-stream`，先转文本再解析字典才不会报错）*
+4. **从输入获取字典**：输入选【第 3 步 文本】
+5. 添加 4 个 **获取字典值**（来源均选【第 4 步 字典】），键依次填 `sha256`、`short_sha256`、`time`、`note`
+6. **如果**（网络防呆）：【`sha256` 字典值】**没有任何值** → **显示提醒** `检测更新失败，请检查网络连接后重试` → **停止此快捷指令**
+7. **从文件夹获取文件**（读取本地现有动态库）：
+   - 文件夹选 `我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`，路径填 `EeveeSpotify.dylib`，展开关闭 **「未找到时报错」**
+8. **生成哈希**：输入选【第 7 步 文件】，类型选 **SHA256**
+9. **如果**（版本比对）：【第 8 步 哈希】**是**【`sha256` 字典值】
+   - **如果成立（已是最新，不下载）**：
+     - **显示提醒**（关闭取消按钮）：标题 `当前已是最新版本`，内容 `当前版本（[short_sha256]）已是最新，无需更新。`
+   - **否则（检测到新包 → 询问确认 → 下载并二次校验 SHA-256）**：
+     1. **显示提醒**（**开启「显示取消按钮」**，点「取消」自动中止，点「好」继续更新）：
+        - 标题：`发现新测试包（[short_sha256]）`
+        - 内容：`构建时间：[time]` / `改动说明：[note]` / `点击「好」立即拉取更新。`
+     2. **获取 URL 内容**（下载最新动态库）：
+        - URL：`https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=` + 【第 1 步 随机数】
+     3. **生成哈希**：输入选【上一步 URL 的内容】，类型选 **SHA256**
+     4. **如果**：【下载文件的 哈希】**是**【`sha256` 字典值】
+        - **存储文件**：保存【下载的 URL 的内容】到 `我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`，子路径 `EeveeSpotify.dylib`，关闭 **「询问存储位置」**，开启 **「覆盖现有文件」**
+        - **显示通知**：`EeveeSpotify 热更新完成（[short_sha256]）` / `SHA-256 校验通过！划掉 Spotify 后台重开即可生效。`
+        - **否则**：**显示提醒** `下载校验失败，未覆盖原文件，请检查网络后重试。`
 
 ### 日常测试流程
-1. 点桌面 **「热更新」** 快捷指令 → 等待 2–3 秒弹出最新构建时间与校验码通知；
+1. 点桌面 **「热更新」** 快捷指令 → 无新包直接提示已是最新；有新包则预览改动说明，点「好」2 秒完成下载校验并覆盖；
 2. 上滑彻底划掉测试版 Spotify 后台 → 重新打开即可体验最新改动！
 
 ---
@@ -112,16 +126,16 @@
 2. Create folder `On My iPhone / LiveContainer / Tweaks / EeveeSpotify/`, download and unzip the one-time open-source runtime bundle [**InitDeps.zip**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) (1.9 MB — contains `EeveeSwiftProtobuf.framework`, `Orion.framework`, `EeveeSpotify.bundle`, and `KaraokeBackgroundShader.metallib`) directly into that folder. The test `.dylib` ships with `@loader_path` RPATH and loads `.bundle` / `.metallib` directly from its own directory.
 3. In LiveContainer, assign the `EeveeSpotify` tweak folder to your test Spotify app.
 
-### iOS Shortcut Setup (No Token · No API Rate Limit · Zero Stale Cache)
-1. **Random Number**: between `1` and `999999`.
-2. **Get Contents of URL** *(download dylib first)*: `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=` + `[Random Number]`.
-3. **If** `[Step 2 Contents]` → **File Size** is greater than `1000 KB`:
-   - **Save File**: save `[Step 2 Contents]` to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`, Subpath `EeveeSpotify.dylib`, **Ask Where to Save = OFF**, **Overwrite If File Exists = ON**.
-   - **Get Contents of URL** *(optional, fetch build info AFTER saving the dylib so Shortcuts never saves the text file by mistake)*: `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt?t=` + `[Random Number]`.
-   - **Show Notification**: `[Build Info Contents]`.
-   - **Otherwise**: **Show Alert** `Download failed, please check your network.`
+### iOS Shortcut Setup (Smart Update Check · SHA-256 Verified · No Token)
+- **One-Click Import (Recommended)**: Download [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) on iPhone Safari, add it to Shortcuts, then bind the two folder pickers (`Get File` & `Save File`) to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`.
+- **How It Works**:
+  1. Generates a **Random Number** (`1`–`999999`) and fetches `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json?t=[Random Number]` (< 1 KB).
+  2. Converts the `application/octet-stream` payload via **Get Text from Input** → **Get Dictionary from Input**, and reads `sha256`, `short_sha256`, `time`, and `note`.
+  3. Computes the local `EeveeSpotify.dylib` **SHA256** hash (**Get File from Folder** with *Error If Not Found = OFF* → **Generate Hash: SHA256**).
+  4. If the hashes match, alerts **"Already Up to Date"** and exits without downloading.
+  5. Otherwise, shows a confirmation alert with build time & changelog (**Cancel** aborts, **OK** downloads `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=[Random Number]`), verifies the downloaded file's **SHA256** against the server hash, overwrites `EeveeSpotify.dylib`, and posts a completion notification.
 
-Tap the Shortcut, wait 2–3 seconds for the notification, force-quit and relaunch Spotify to test the latest build immediately. Please report findings with screenshots and the build SHA at [Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues).
+Force-quit and relaunch Spotify after updating. Please report findings with screenshots and the build SHA at [Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues).
 
 ---
 
