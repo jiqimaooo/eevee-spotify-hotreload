@@ -23,23 +23,21 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 18:44:27` |
+| **构建时间** | `2026-12-11 18:54:20` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `3e4c0477`（完整：`3e4c0477475403c96955c7ec09222c2b1d68483808bb5ab59fcbe52431d95864`） |
-| **产物大小** | `5.13 MiB`（`5377568` bytes） |
-| **本次测试内容** | 极简纯歌词页面 v2.1：彻底移除顶部封面歌名与底部所有播控按钮、隐藏翻译与拼音只留纯净歌词；用公开 CIGaussianBlur 透明离屏纹理彻底消除非当前行黑底块；歌词画布与顶栏物理隔离绝不重叠；升级 Metal 空间分区域彩团流光背景告别灰雾；新增设置项按系统语言自适应（简中/繁中/日/韩/英） |
+| **SHA-256 校验** | `69903f2b`（完整：`69903f2b626c9a4b01f838166daa2d3f4e50da99f9a1c666ba59c315fbf78e3b`） |
+| **产物大小** | `5.13 MiB`（`5377536` bytes） |
+| **本次测试内容** | Apple Music 歌词页 v2.2 三连修复：1）修复点击歌词跳回 0:00（反汇编实锤改调 SPTEsperantoPlayer 单参 seekTo: 并将四参 creatorTimestampPositionMs 修正为 -1.0）；）重构 CJK 逐字拆解与独立丝滑微抬曲线，彻底消除一排一排跳动实现真正逐字顺滑扫亮；）移除背景白雾大阴影、激活行瞬间隐藏模糊底片并取消滚动/高亮切换时的整屏背景明暗跳变，高亮精准聚焦在字形本身 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 18:44:27` · 校验 `3e4c0477` **（当前最新）**
-- 极简纯歌词页面 v2.1：彻底移除顶部封面歌名与底部所有播控按钮、隐藏翻译与拼音只留纯净歌词
-- 用公开 CIGaussianBlur 透明离屏纹理彻底消除非当前行黑底块
-- 歌词画布与顶栏物理隔离绝不重叠
-- 升级 Metal 空间分区域彩团流光背景告别灰雾
-- 新增设置项按系统语言自适应（简中/繁中/日/韩/英）
+### `2026-12-11 18:54:20` · 校验 `69903f2b` **（当前最新）**
+- Apple Music 歌词页 v2.2 三连修复：1）修复点击歌词跳回 0:00（反汇编实锤改调 SPTEsperantoPlayer 单参 seekTo: 并将四参 creatorTimestampPositionMs 修正为 -1.0）
+- ）重构 CJK 逐字拆解与独立丝滑微抬曲线，彻底消除一排一排跳动实现真正逐字顺滑扫亮
+- ）移除背景白雾大阴影、激活行瞬间隐藏模糊底片并取消滚动/高亮切换时的整屏背景明暗跳变，高亮精准聚焦在字形本身
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
