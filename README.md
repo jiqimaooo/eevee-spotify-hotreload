@@ -23,21 +23,21 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 20:18:24` |
+| **构建时间** | `2026-12-11 20:42:30` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `1740d56d`（完整：`1740d56d2e470f117bc5bd0c8cdaee6fbd3aedfec7a4b26ef81af7ad6c6ba45b`） |
-| **产物大小** | `5.15 MiB`（`5395088` bytes） |
-| **本次测试内容** | 修复自定义歌词视图「模糊强度」滑块上限被封死在 4.8pt 的问题；0.0~4.0 全行程真实动态缩放柔虚/深虚半径与防裁边边距（0.0 全清晰、1.5 原版景深、4.0 强虚化）；每次打开歌词页实时同步最新设置 |
+| **SHA-256 校验** | `21ecec3c`（完整：`21ecec3c7589750b3ef5bceb5b394a94ae50ab378b009575c3b7263d67cc0e51`） |
+| **产物大小** | `5.15 MiB`（`5395024` bytes） |
+| **本次测试内容** | 移除自定义歌词视图中的「反向」选项及无效翻转逻辑；保留「模糊强度」滑块（默认 1.5）并支持全行程动态景深调节；同步更新自定义歌词视图的多语言说明文案 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [一键导入快捷指令 (.shortcut)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 20:18:24` · 校验 `1740d56d` **（当前最新）**
-- 修复自定义歌词视图「模糊强度」滑块上限被封死在 4.8pt 的问题
-- 0.0~4.0 全行程真实动态缩放柔虚/深虚半径与防裁边边距（0.0 全清晰、1.5 原版景深、4.0 强虚化）
-- 每次打开歌词页实时同步最新设置
+### `2026-12-11 20:42:30` · 校验 `21ecec3c` **（当前最新）**
+- 移除自定义歌词视图中的「反向」选项及无效翻转逻辑
+- 保留「模糊强度」滑块（默认 1.5）并支持全行程动态景深调节
+- 同步更新自定义歌词视图的多语言说明文案
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
