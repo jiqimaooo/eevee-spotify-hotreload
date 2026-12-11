@@ -23,21 +23,20 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 19:03:56` |
+| **构建时间** | `2026-12-11 19:16:15` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `4531d2e9`（完整：`4531d2e97960de467c31ac64213f5846c337e89077e563f7cdb42cd009829538`） |
-| **产物大小** | `5.13 MiB`（`5377536` bytes） |
-| **本次测试内容** | Apple Music 歌词页 v2.4 收口精修：1）修复下拉关闭后闪回二次动画（滑出后直接静默 dismiss 且改为 overFullScreen 实时透出 Spotify 播放页）；）彻底移除右上角突兀的下拉按钮，顶部只留极简居中抓手（支持下拉或轻点关闭）；）根治首次打开瞬间字摞一起并下沉（同步预置间奏展开态、rebuildRows 瞬间落位全部行坐标，安全区注入前同步 snap） |
+| **SHA-256 校验** | `a9258653`（完整：`a9258653f387d5b3bb3c99a27898710dee37e1d3091ae873a60b29e0b8486462`） |
+| **产物大小** | `5.15 MiB`（`5395088` bytes） |
+| **本次测试内容** | Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 19:03:56` · 校验 `4531d2e9` **（当前最新）**
-- Apple Music 歌词页 v2.4 收口精修：1）修复下拉关闭后闪回二次动画（滑出后直接静默 dismiss 且改为 overFullScreen 实时透出 Spotify 播放页）
-- ）彻底移除右上角突兀的下拉按钮，顶部只留极简居中抓手（支持下拉或轻点关闭）
-- ）根治首次打开瞬间字摞一起并下沉（同步预置间奏展开态、rebuildRows 瞬间落位全部行坐标，安全区注入前同步 snap）
+### `2026-12-11 19:16:15` · 校验 `a9258653` **（当前最新）**
+- Apple Music 歌词页 v2.5 原生入口零闪烁直通：1）放弃原生页嵌子视图，改为双保险源头拦截（原生歌词卡片右上角展开按钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏
+- ）新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
