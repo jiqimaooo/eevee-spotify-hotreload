@@ -23,21 +23,20 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 20:42:30` |
+| **构建时间** | `2026-12-11 21:46:06` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `21ecec3c`（完整：`21ecec3c7589750b3ef5bceb5b394a94ae50ab378b009575c3b7263d67cc0e51`） |
-| **产物大小** | `5.15 MiB`（`5395024` bytes） |
-| **本次测试内容** | 移除自定义歌词视图中的「反向」选项及无效翻转逻辑；保留「模糊强度」滑块（默认 1.5）并支持全行程动态景深调节；同步更新自定义歌词视图的多语言说明文案 |
+| **SHA-256 校验** | `a0f1aa82`（完整：`a0f1aa822bd8a4ab5d54d880a634fc35061fa59da8348779403f27c628d2f2fa`） |
+| **产物大小** | `5.15 MiB`（`5395168` bytes） |
+| **本次测试内容** | 修复迷你播放器与下方歌单/列表歌曲重合时点击穿透误点歌曲的问题：新增窗口级 LCA 景深命中兜底与精确胶囊边界拦截，完整覆盖滚动折叠下沉、底部横幅抬升及胶囊内部间隙场景，且绝不干扰全屏播放页、侧边栏或上层弹层；同步加固折叠态左右圆形按钮与抬升态液态玻璃底栏的触摸防穿透 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [一键导入快捷指令 (.shortcut)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 20:42:30` · 校验 `21ecec3c` **（当前最新）**
-- 移除自定义歌词视图中的「反向」选项及无效翻转逻辑
-- 保留「模糊强度」滑块（默认 1.5）并支持全行程动态景深调节
-- 同步更新自定义歌词视图的多语言说明文案
+### `2026-12-11 21:46:06` · 校验 `a0f1aa82` **（当前最新）**
+- 修复迷你播放器与下方歌单/列表歌曲重合时点击穿透误点歌曲的问题：新增窗口级 LCA 景深命中兜底与精确胶囊边界拦截，完整覆盖滚动折叠下沉、底部横幅抬升及胶囊内部间隙场景，且绝不干扰全屏播放页、侧边栏或上层弹层
+- 同步加固折叠态左右圆形按钮与抬升态液态玻璃底栏的触摸防穿透
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
