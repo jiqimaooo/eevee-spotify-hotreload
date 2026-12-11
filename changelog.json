@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-12 00:57:14",
+    "baseline": "2c8128a",
+    "sha256": "92ad8f3326c5de235f5b37395d9a63ae9833113223b29a96c9ad21c40919ba95",
+    "short_sha256": "92ad8f33",
+    "size_bytes": 5445936,
+    "size_mib": "5.19",
+    "changes": [
+      "支持无时间轴/无法滚动的静态歌词统一进入 Apple Music 流光背景静态阅读模式（彻底告别有 Canvas 视频动图歌曲回退旧版半透明原生歌词页，所有行清晰展示、支持 120Hz 自由惯性滑动且点击不误跳 0:00）",
+      "新增 HomePod (AirPlay) 与蓝牙全自动音频延迟补偿引擎（零新增开关，实时监听 AVAudioSession 路由与系统实测 outputLatency 并辅以 AirPlay 2 基准兜底与 Spotify Connect 远控守卫，平滑对齐扬声器发声时刻且点击歌词跳转零倒退）"
+    ]
+  },
+  {
     "time": "2026-12-11 23:43:48",
     "baseline": "cae4b76+未提交测试改动",
     "sha256": "d92007af19ec9e5232c83a5adbedcb2967d98ab2419902c42d41ba68f5c78aaf",

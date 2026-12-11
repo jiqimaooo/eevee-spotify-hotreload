@@ -23,12 +23,12 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试**（本轮累计 `11` 次未发版迭代） |
-| **构建时间** | `2026-12-11 23:43:48` |
-| **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `d92007af`（完整：`d92007af19ec9e5232c83a5adbedcb2967d98ab2419902c42d41ba68f5c78aaf`） |
-| **产物大小** | `5.18 MiB`（`5428672` bytes） |
-| **本次测试内容** | 补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 Apple Music 歌词页；卡片正文采用非 UIControl 透明点击层保证播放页上下滑动完全顺畅，卡片顶部栏分享/翻译/降人声按钮照常可用 |
+| **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试**（本轮累计 `12` 次未发版迭代） |
+| **构建时间** | `2026-12-12 00:57:14` |
+| **代码基线** | `2c8128a` |
+| **SHA-256 校验** | `92ad8f33`（完整：`92ad8f3326c5de235f5b37395d9a63ae9833113223b29a96c9ad21c40919ba95`） |
+| **产物大小** | `5.19 MiB`（`5445936` bytes） |
+| **本次测试内容** | 支持无时间轴/无法滚动的静态歌词统一进入 Apple Music 流光背景静态阅读模式（彻底告别有 Canvas 视频动图歌曲回退旧版半透明原生歌词页，所有行清晰展示、支持 120Hz 自由惯性滑动且点击不误跳 0:00）；新增 HomePod (AirPlay) 与蓝牙全自动音频延迟补偿引擎（零新增开关，实时监听 AVAudioSession 路由与系统实测 outputLatency 并辅以 AirPlay 2 基准兜底与 Spotify Connect 远控守卫，平滑对齐扬声器发声时刻且点击歌词跳转零倒退） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -36,42 +36,46 @@
 
 ## 最近更新的功能信息（尚未发布至正式 Release）
 
-> 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：当前主仓库最新正式 Release 为 [**`v7.5.1.7`**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest)。本热更新通道现已领先正式版 **`11` 次测试迭代**，以下新功能与修复**均尚未发布到正式 Release**，验收稳定后将随 **`v8.0.0`** 正式发版！
+> 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：当前主仓库最新正式 Release 为 [**`v7.5.1.7`**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest)。本热更新通道现已领先正式版 **`12` 次测试迭代**，以下新功能与修复**均尚未发布到正式 Release**，验收稳定后将随 **`v8.0.0`** 正式发版！
 
-### 🔧 本次构建改动与修复（`2026-12-11 23:43:48` · 校验 `d92007af`）
+### 🔧 本次构建改动与修复（`2026-12-12 00:57:14` · 校验 `92ad8f33`）
 
-- 补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 Apple Music 歌词页
-- 卡片正文采用非 UIControl 透明点击层保证播放页上下滑动完全顺畅，卡片顶部栏分享/翻译/降人声按钮照常可用
+- 支持无时间轴/无法滚动的静态歌词统一进入 Apple Music 流光背景静态阅读模式（彻底告别有 Canvas 视频动图歌曲回退旧版半透明原生歌词页，所有行清晰展示、支持 120Hz 自由惯性滑动且点击不误跳 0:00）
+- 新增 HomePod (AirPlay) 与蓝牙全自动音频延迟补偿引擎（零新增开关，实时监听 AVAudioSession 路由与系统实测 outputLatency 并辅以 AirPlay 2 基准兜底与 Spotify Connect 远控守卫，平滑对齐扬声器发声时刻且点击歌词跳转零倒退）
 
 ### 🆕 最近的新功能（待发 `v8.0.0` · 尚未发布至正式 Release）
 
 - 1:1 复刻 Apple Music 沉浸式自定义歌词页：120Hz 原生 UIKit 引擎、逐字羽化扫光与词级微浮起回落、弹簧波浪级联滚动（360ms 提前量丝滑停稳）、长间奏三点呼吸动画、对唱右对齐与伴唱展开、封面多 Pass Metal 动态流光背景（极简纯净全屏，无多余顶底按钮遮挡）
-- 全入口零闪烁接管原生全屏歌词：点击播放页歌词胶囊、原生歌词卡片正文、放大按钮及播放页内嵌单行歌词，均无缝直通自定义 Apple Music 歌词页，同时保留原生顶栏分享 / 翻译 / 降人声按钮
+- 全入口零闪烁接管原生全屏歌词（含无时间轴静态歌词）：点击歌词胶囊、原生歌词卡片正文、放大按钮及播放页内嵌单行歌词，无论逐字、逐行还是无滚动纯文本歌词，均统一进入 Apple Music 流光背景页（无时间轴歌词自动切换清晰自由滚动阅读模式，彻底告别旧版半透明 Canvas 遮罩），同时保留原生顶栏分享 / 翻译 / 降人声按钮
+- HomePod (AirPlay) & 蓝牙全自动音频延迟补偿：无需任何手动校准开关，实时感知 AVAudioSession 输出路由与系统实测 outputLatency（并辅以 AirPlay 2 基准兜底与 Spotify Connect 远控守卫），自动平滑对齐 HomePod / 蓝牙耳机真实发声时刻，点击歌词跳转零倒退
 - 精简并自适应多语言的歌词设置项：移除冗余「反向」开关，保留默认 1.5 的「模糊强度」滑块（0.0~4.0 全行程真实动态缩放景深虚化），新增多语言内置兜底（单文件热更新即可自动跟随系统语言）
 
 ### 🛠️ 本轮累计修复（较正式版 `v7.5.1.7`）
 
+- 修复无时间轴 / 无法滚动歌词且含 Canvas 视频动图背景时回退到 Spotify 旧版半透明原生歌词页的问题
+- 修复连接 HomePod (AirPlay) 播放时手机自定义歌词比实际发声快约 1.5–2 秒的不同步问题
 - 修复迷你播放器与下方歌单 / 列表歌曲重合时的点击穿透误点问题（覆盖滚动折叠下沉、底部横幅上抬及胶囊内部间隙，并同步加固折叠圆钮与液态玻璃底栏防穿透）
 - 修复原生歌词卡片点击穿透与滑动冲突：采用非 UIControl 透明点击层保证播放页上下滑动顺畅不卡手
 - 修复下拉关闭弹层闪回二次动画、原生入口切入/切出瞬时闪烁、打开瞬间闪紫底以及首帧歌词行距叠压下沉问题
 - 修复点击任意歌词行跳转时从头（0:00）播放的 Bug，现已通过原生 Esperanto Seek 接口精准跳转并乐观防回弹
 - 修复模糊强度滑块上限被封死与逐字高亮成排跳动 / 整行背底泛亮问题，恢复精准字形区域逐字扫光
 
-### 📦 尚未发布至正式 Release 的最近迭代（共 `11` 次构建）
+### 📦 尚未发布至正式 Release 的最近迭代（共 `12` 次构建）
 
 | 构建时间 | 校验码 | 本次迭代要点 |
 | :--- | :--- | :--- |
-| `2026-12-11 23:43:48` | `d92007af` `最新` | 补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 App… |
+| `2026-12-12 00:57:14` | `92ad8f33` `最新` | 支持无时间轴/无法滚动的静态歌词统一进入 Apple Music 流光背景静态阅读模式（彻底告别有 Canvas 视频动图歌曲回退旧版半透明原生歌词页，所有行清晰展示、支持 120H… |
+| `2026-12-11 23:43:48` | `d92007af` | 补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 App… |
 | `2026-12-11 21:46:06` | `a0f1aa82` | 修复迷你播放器与下方歌单/列表歌曲重合时点击穿透误点歌曲的问题：新增窗口级 LCA 景深命中兜底与精确胶囊边界拦截，完整覆盖滚动折叠下沉、底部横幅抬升及胶囊内部间隙场景，且绝不干扰全… |
 | `2026-12-11 20:42:30` | `21ecec3c` | 移除自定义歌词视图中的「反向」选项及无效翻转逻辑；保留「模糊强度」滑块（默认 1.5）并支持全行程动态景深调节；同步更新自定义歌词视图的多语言说明文案 |
 | `2026-12-11 20:18:24` | `1740d56d` | 修复自定义歌词视图「模糊强度」滑块上限被封死在 4.8pt 的问题；0.0~4.0 全行程真实动态缩放柔虚/深虚半径与防裁边边距（0.0 全清晰、1.5 原版景深、4.0 强虚化）；… |
-| `2026-12-11 20:03:23` | `a9258653` | Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.presen… |
 
 <details>
-<summary>👉 点此展开本轮更早的 6 次未发版测试迭代（直达本轮首测 `879d3fe4`）</summary>
+<summary>👉 点此展开本轮更早的 7 次未发版测试迭代（直达本轮首测 `879d3fe4`）</summary>
 
 | 构建时间 | 校验码 | 本次迭代要点 |
 | :--- | :--- | :--- |
+| `2026-12-11 20:03:23` | `a9258653` | Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.presen… |
 | `2026-12-11 19:03:56` | `4531d2e9` | Apple Music 歌词页 v2.4 收口精修：1）修复下拉关闭后闪回二次动画（滑出后直接静默 dismiss 且改为 overFullScreen 实时透出 Spotify 播… |
 | `2026-12-11 18:58:56` | `627fed82` | Apple Music 歌词页 v2.3 同曲录屏 1:1 精调：1）新增 360ms 滚动提前量，上一句结束即提前滚到位停稳再卡点逐字亮起；2）升级双级透明 CIGaussianB… |
 | `2026-12-11 18:54:20` | `69903f2b` | Apple Music 歌词页 v2.2 三连修复：1）修复点击歌词跳回 0:00（反汇编实锤改调 SPTEsperantoPlayer 单参 seekTo: 并将四参 creato… |
@@ -241,14 +245,17 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 > ⚡ **Fast-Track Dev Testing Channel** for [EeveeSpotifyReincarnated (jiqimaooo's Fork)](https://github.com/jiqimaooo/EeveeSpotifyReincarnated).
 > New UI fixes and tweaks are pushed here immediately as a standalone rootless `EeveeSpotify.dylib` before reaching stable releases. See [**CHANGELOG.md**](CHANGELOG.md) for every hot-reload update's details. For daily stable use, grab the latest `.deb` from [Stable Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest).
 
-### ✨ Unreleased Highlights (Ahead of `v7.5.1.7` → Upcoming `v8.0.0` · 11 dev builds)
+### ✨ Unreleased Highlights (Ahead of `v7.5.1.7` → Upcoming `v8.0.0` · 12 dev builds)
 
 **New Features (Not yet in stable release):**
 - 1:1 Apple Music-style full-screen custom lyrics view: 120Hz native UIKit engine, feathered per-syllable glow & lift, spring cascade scrolling, 3-dot interlude breathing indicator, duet alignment & Metal fluid album-art background
-- Zero-flicker takeover for all native fullscreen lyrics entry points (capsule, lyrics card body, expand button, inline synced line) while keeping share / translate / vocal-removal buttons intact
+- Zero-flicker takeover for all native fullscreen lyrics entry points, including static/unsynced lyrics rendered in a clean scrollable reading mode over the Apple Music fluid background
+- Zero-config automatic audio output latency compensation for AirPlay (HomePod) and Bluetooth routes with Spotify Connect remote guard
 - Streamlined localized lyrics settings with full-range adjustable Blur Intensity (default 1.5, 0.0–4.0) and built-in localization fallback
 
 **Recent Fixes:**
+- Fixed unsynced/non-scrolling lyrics on Canvas tracks falling back to Spotify's translucent native lyrics page
+- Fixed custom lyrics running ~1.5–2s ahead of acoustic playback when streaming to HomePod over AirPlay
 - Fixed mini player tap-through onto underlying playlist / track rows across collapsed dock, banner-lifted states, and capsule gaps
 - Fixed lyrics card scroll vs. tap interference via a non-UIControl transparent tap shield
 - Fixed dismiss flash, native-entry open/close flicker, initial purple background flash, and first-frame line overlap
