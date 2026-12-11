@@ -70,8 +70,8 @@
     "size_mib": "5.13",
     "changes": [
       "Apple Music 歌词页 v2.4 收口精修：1）修复下拉关闭后闪回二次动画（滑出后直接静默 dismiss 且改为 overFullScreen 实时透出 Spotify 播放页）",
-      "）彻底移除右上角突兀的下拉按钮，顶部只留极简居中抓手（支持下拉或轻点关闭）",
-      "）根治首次打开瞬间字摞一起并下沉（同步预置间奏展开态、rebuildRows 瞬间落位全部行坐标，安全区注入前同步 snap）"
+      "2）彻底移除彻底移除右上角突兀的下拉按钮，顶部只留极简居中抓手（支持下拉或轻点关闭）",
+      "3）根治首次打开根治首次打开瞬间字摞一起并下沉（同步预置间奏展开态、rebuildRows 瞬间落位全部行坐标，安全区注入前同步 snap）"
     ]
   },
   {
@@ -139,7 +139,7 @@
     "size_bytes": 5410720,
     "size_mib": "5.16",
     "changes": [
-      ":1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）",
+      "1:1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）",
       "新增多 Pass Metal 专辑封面旋转流光背景、两级 Kawase 柔化、防色带抖动与切歌自动交叉淡入",
       "全新 120Hz 原生 UIKit 弹簧级联滚轮、动态景深模糊、CoreText 羽化逐字扫光/微浮起/长音辉光与 CJK 完美折行",
       "支持 SpicyLyrics 对唱左右分栏、括号伴唱展开、间奏三点呼吸与音译开关",

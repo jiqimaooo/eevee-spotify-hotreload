@@ -12,5 +12,22 @@
   ],
   "init_deps_sha256": "6b2a441c60767699c0e0b1dfa34825e2ea86e72ba9bbd770703fce80f0c0cb93",
   "init_deps_size_bytes": 1950644,
-  "init_deps_url": "https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip"
+  "init_deps_url": "https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip",
+  "unreleased": {
+    "stable_release": "v7.5.1.7",
+    "next_release": "v8.0.0",
+    "builds_count": 11,
+    "new_features": [
+      "1:1 复刻 Apple Music 沉浸式自定义歌词页：120Hz 原生 UIKit 引擎、逐字羽化扫光与词级微浮起回落、弹簧波浪级联滚动（360ms 提前量丝滑停稳）、长间奏三点呼吸动画、对唱右对齐与伴唱展开、封面多 Pass Metal 动态流光背景（极简纯净全屏，无多余顶底按钮遮挡）",
+      "全入口零闪烁接管原生全屏歌词：点击播放页歌词胶囊、原生歌词卡片正文、放大按钮及播放页内嵌单行歌词，均无缝直通自定义 Apple Music 歌词页，同时保留原生顶栏分享 / 翻译 / 降人声按钮",
+      "精简并自适应多语言的歌词设置项：移除冗余「反向」开关，保留默认 1.5 的「模糊强度」滑块（0.0~4.0 全行程真实动态缩放景深虚化），新增多语言内置兜底（单文件热更新即可自动跟随系统语言）"
+    ],
+    "recent_fixes": [
+      "修复迷你播放器与下方歌单 / 列表歌曲重合时的点击穿透误点问题（覆盖滚动折叠下沉、底部横幅上抬及胶囊内部间隙，并同步加固折叠圆钮与液态玻璃底栏防穿透）",
+      "修复原生歌词卡片点击穿透与滑动冲突：采用非 UIControl 透明点击层保证播放页上下滑动顺畅不卡手",
+      "修复下拉关闭弹层闪回二次动画、原生入口切入/切出瞬时闪烁、打开瞬间闪紫底以及首帧歌词行距叠压下沉问题",
+      "修复点击任意歌词行跳转时从头（0:00）播放的 Bug，现已通过原生 Esperanto Seek 接口精准跳转并乐观防回弹",
+      "修复模糊强度滑块上限被封死与逐字高亮成排跳动 / 整行背底泛亮问题，恢复精准字形区域逐字扫光"
+    ]
+  }
 }
