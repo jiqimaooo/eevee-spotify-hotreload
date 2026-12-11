@@ -273,7 +273,8 @@ Please report findings with screenshots and the build SHA at [Issues](https://gi
 
 ---
 
-## 免责与合规说明 / Disclaimer
+## 开源协议、溯源与免责说明 / License, Attribution & Disclaimer
 
-- 本仓库仅分发开源插件编译产物（`EeveeSpotify.dylib` / 一次性开源依赖 `InitDeps.zip`）与构建元数据，**绝不托管或分发闭源 Spotify `.ipa`**。
-- 本仓库仅用于开发测试与问题验证，不保证每个测试构建的长期稳定性；最终稳定发布请以 [EeveeSpotifyReincarnated Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases) 为准。
+- **开源协议与源码**：本测试通道产出的 `EeveeSpotify.dylib` 严格遵循 [**GNU General Public License v3.0 (GPLv3)**](LICENSE) 协议，对应源码托管于主仓库 [**jiqimaooo/EeveeSpotifyReincarnated**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated)（基于上游开源项目 [**SideloadLabs/EeveeSpotifyReincarnated**](https://github.com/SideloadLabs/EeveeSpotifyReincarnated) 独立增强维护，谨此致谢上游全部维护者与贡献者）。
+- **合规红线**：本仓库仅分发开源插件编译产物（`EeveeSpotify.dylib` / 一次性开源依赖 `InitDeps.zip`）与构建元数据，**绝不托管或分发闭源 Spotify `.ipa`**，与 Spotify AB 无任何关联或背书。
+- **稳定性提示**：本仓库仅用于开发测试与问题验证，不保证每个测试构建的长期稳定性；最终稳定发布请以 [EeveeSpotifyReincarnated Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases) 为准。
