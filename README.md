@@ -23,23 +23,21 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 18:58:56` |
+| **构建时间** | `2026-12-11 19:03:56` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `627fed82`（完整：`627fed82831e6bc8a4559d37c06e9d43e2b04d09a08fe3e241fd1ee0f840fe8e`） |
+| **SHA-256 校验** | `4531d2e9`（完整：`4531d2e97960de467c31ac64213f5846c337e89077e563f7cdb42cd009829538`） |
 | **产物大小** | `5.13 MiB`（`5377536` bytes） |
-| **本次测试内容** | Apple Music 歌词页 v2.3 同曲录屏 1:1 精调：1）新增 360ms 滚动提前量，上一句结束即提前滚到位停稳再卡点逐字亮起；）升级双级透明 CIGaussianBlur（1.6pt 柔虚 + 4.8pt 深虚）实现真渐进大光圈景深；）按原版比例提升字号（31.5/33.5pt）、收紧段距与微提黄金焦区；）加宽羽化扫光边缘至 0.56× 并回调未唱亮度至 0.42；）放大流光光团尺度与 Kawase 柔化步长 |
+| **本次测试内容** | Apple Music 歌词页 v2.4 收口精修：1）修复下拉关闭后闪回二次动画（滑出后直接静默 dismiss 且改为 overFullScreen 实时透出 Spotify 播放页）；）彻底移除右上角突兀的下拉按钮，顶部只留极简居中抓手（支持下拉或轻点关闭）；）根治首次打开瞬间字摞一起并下沉（同步预置间奏展开态、rebuildRows 瞬间落位全部行坐标，安全区注入前同步 snap） |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 18:58:56` · 校验 `627fed82` **（当前最新）**
-- Apple Music 歌词页 v2.3 同曲录屏 1:1 精调：1）新增 360ms 滚动提前量，上一句结束即提前滚到位停稳再卡点逐字亮起
-- ）升级双级透明 CIGaussianBlur（1.6pt 柔虚 + 4.8pt 深虚）实现真渐进大光圈景深
-- ）按原版比例提升字号（31.5/33.5pt）、收紧段距与微提黄金焦区
-- ）加宽羽化扫光边缘至 0.56× 并回调未唱亮度至 0.42
-- ）放大流光光团尺度与 Kawase 柔化步长
+### `2026-12-11 19:03:56` · 校验 `4531d2e9` **（当前最新）**
+- Apple Music 歌词页 v2.4 收口精修：1）修复下拉关闭后闪回二次动画（滑出后直接静默 dismiss 且改为 overFullScreen 实时透出 Spotify 播放页）
+- ）彻底移除右上角突兀的下拉按钮，顶部只留极简居中抓手（支持下拉或轻点关闭）
+- ）根治首次打开瞬间字摞一起并下沉（同步预置间奏展开态、rebuildRows 瞬间落位全部行坐标，安全区注入前同步 snap）
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
