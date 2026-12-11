@@ -1,5 +1,20 @@
 [
   {
+    "time": "2026-12-11 18:32:37",
+    "baseline": "cae4b76+未提交测试改动",
+    "sha256": "879d3fe429d9145b9296bd2a9a16ee57c7bb0322fc2d09a24425ce324bc92e47",
+    "short_sha256": "879d3fe4",
+    "size_bytes": 5410720,
+    "size_mib": "5.16",
+    "changes": [
+      ":1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）",
+      "新增多 Pass Metal 专辑封面旋转流光背景、两级 Kawase 柔化、防色带抖动与切歌自动交叉淡入",
+      "全新 120Hz 原生 UIKit 弹簧级联滚轮、动态景深模糊、CoreText 羽化逐字扫光/微浮起/长音辉光与 CJK 完美折行",
+      "支持 SpicyLyrics 对唱左右分栏、括号伴唱展开、间奏三点呼吸与音译开关",
+      "新增顶部跑马灯迷你头栏、底部可拖动进度条/真播控/点击歌词跳转/AirPlay 与接管原生全屏歌词入口"
+    ]
+  },
+  {
     "time": "2026-12-11 12:44:22",
     "baseline": "3c32050+未提交测试改动",
     "sha256": "44914451b0bf399d4849dcc35e299758e9f09e6ab5dd550cfdf80609150f85a4",

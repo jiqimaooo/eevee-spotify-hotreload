@@ -23,20 +23,23 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 12:44:22` |
-| **代码基线** | `3c32050+未提交测试改动` |
-| **SHA-256 校验** | `44914451`（完整：`44914451b0bf399d4849dcc35e299758e9f09e6ab5dd550cfdf80609150f85a4`） |
-| **产物大小** | `5.06 MiB`（`5305760` bytes） |
-| **本次测试内容** | 修复浅色模式下点击左上角头像打开侧边栏闪退问题（移除 viewDidLoad 中提前修改 overrideUserInterfaceStyle 引发的约束异常并增加重入守卫）；补齐浅色与深色模式双向切换冷启动同步还原逻辑 |
+| **构建时间** | `2026-12-11 18:32:37` |
+| **代码基线** | `cae4b76+未提交测试改动` |
+| **SHA-256 校验** | `879d3fe4`（完整：`879d3fe429d9145b9296bd2a9a16ee57c7bb0322fc2d09a24425ce324bc92e47`） |
+| **产物大小** | `5.16 MiB`（`5410720` bytes） |
+| **本次测试内容** | :1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）；新增多 Pass Metal 专辑封面旋转流光背景、两级 Kawase 柔化、防色带抖动与切歌自动交叉淡入；全新 120Hz 原生 UIKit 弹簧级联滚轮、动态景深模糊、CoreText 羽化逐字扫光/微浮起/长音辉光与 CJK 完美折行；支持 SpicyLyrics 对唱左右分栏、括号伴唱展开、间奏三点呼吸与音译开关；新增顶部跑马灯迷你头栏、底部可拖动进度条/真播控/点击歌词跳转/AirPlay 与接管原生全屏歌词入口 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 12:44:22` · 校验 `44914451` **（当前最新）**
-- 修复浅色模式下点击左上角头像打开侧边栏闪退问题（移除 viewDidLoad 中提前修改 overrideUserInterfaceStyle 引发的约束异常并增加重入守卫）
-- 补齐浅色与深色模式双向切换冷启动同步还原逻辑
+### `2026-12-11 18:32:37` · 校验 `879d3fe4` **（当前最新）**
+- :1 复刻 Apple Music 沉浸式歌词页首测版（feat/apple-music-lyrics）
+- 新增多 Pass Metal 专辑封面旋转流光背景、两级 Kawase 柔化、防色带抖动与切歌自动交叉淡入
+- 全新 120Hz 原生 UIKit 弹簧级联滚轮、动态景深模糊、CoreText 羽化逐字扫光/微浮起/长音辉光与 CJK 完美折行
+- 支持 SpicyLyrics 对唱左右分栏、括号伴唱展开、间奏三点呼吸与音译开关
+- 新增顶部跑马灯迷你头栏、底部可拖动进度条/真播控/点击歌词跳转/AirPlay 与接管原生全屏歌词入口
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
