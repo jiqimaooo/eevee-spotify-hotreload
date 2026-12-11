@@ -23,7 +23,7 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 19:53:28` |
+| **构建时间** | `2026-12-11 20:03:23` |
 | **代码基线** | `cae4b76+未提交测试改动` |
 | **SHA-256 校验** | `a9258653`（完整：`a9258653f387d5b3bb3c99a27898710dee37e1d3091ae873a60b29e0b8486462`） |
 | **产物大小** | `5.15 MiB`（`5395088` bytes） |
@@ -34,7 +34,7 @@
 
 ## 最新更新记录
 
-### `2026-12-11 19:53:28` · 校验 `a9258653` **（当前最新）**
+### `2026-12-11 20:03:23` · 校验 `a9258653` **（当前最新）**
 - Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏
 - 新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底
 
@@ -72,6 +72,8 @@
 2. 打开该快捷指令编辑，仅需把下面 **2 处文件夹位置** 点选成 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`** 即可一劳永逸：
    - 中段：`从路径 EeveeSpotify.dylib 获取 [文件夹] 中的文件`
    - 末尾：`将 URL 的内容 存储到 [文件夹]`（子路径 `EeveeSpotify.dylib`）
+
+> 🌐 **国内网络环境提示**：中国大陆网络访问 GitHub 下载直链及导入/运行快捷指令时可能需要先连接 VPN / 代理。如果你习惯让快捷指令自动开关代理，可在导入后自行在开头添加对应代理 App（如 Shadowrocket、Stash、Quantumult X 等）的「打开 VPN + 等待 2 秒」动作，并在末尾添加「关闭 VPN」动作。
 
 #### 方式二：手动新建快捷指令（完整动作清单）
 在手机「快捷指令」App 新建快捷指令（可改名为 **「热更新」** 并添加到主屏幕），按顺序添加：
@@ -128,6 +130,7 @@
 
 ### iOS Shortcut Setup (Smart Update Check · SHA-256 Verified · No Token)
 - **One-Click Import (Recommended)**: Download [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) on iPhone Safari, add it to Shortcuts, then bind the two folder pickers (`Get File` & `Save File`) to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`.
+- **Network Note**: In regions with restricted access to GitHub (e.g., Mainland China), please enable a VPN/proxy before running the shortcut (you can optionally add your proxy app's Start/Stop VPN actions at the beginning and end of the shortcut).
 - **How It Works**:
   1. Generates a **Random Number** (`1`–`999999`) and fetches `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json?t=[Random Number]` (< 1 KB).
   2. Converts the `application/octet-stream` payload via **Get Text from Input** → **Get Dictionary from Input**, and reads `sha256`, `short_sha256`, `time`, and `note`.
