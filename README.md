@@ -23,20 +23,19 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 20:03:23` |
+| **构建时间** | `2026-12-11 20:17:26` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `a9258653`（完整：`a9258653f387d5b3bb3c99a27898710dee37e1d3091ae873a60b29e0b8486462`） |
+| **SHA-256 校验** | `1740d56d`（完整：`1740d56d2e470f117bc5bd0c8cdaee6fbd3aedfec7a4b26ef81af7ad6c6ba45b`） |
 | **产物大小** | `5.15 MiB`（`5395088` bytes） |
-| **本次测试内容** | Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏；新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底 |
+| **本次测试内容** | Apple Music 歌词页 v2.6：修复自定义歌词视图「模糊强度」滑块（0.0~4.0）上限被封死在 4.8pt 导致拉高无变化的问题，现改为随滑块全行程动态缩放柔虚/深虚半径与防裁边边距（0.0 全清晰、1.5 Apple Music 原版景深、4.0 强虚化）并在每次显示时立即同步最新设置 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [一键导入快捷指令 (.shortcut)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 20:03:23` · 校验 `a9258653` **（当前最新）**
-- Apple Music 歌词页 v2.5 原生入口零闪烁直通：放弃原生页嵌子视图，改为双保险源头拦截（原生卡片右上角展开钮前置拦截 + UIViewController.present 拦截 FullscreenElementViewController），展开与收起 100% 同胶囊按钮零闪烁、下拉不再露出原生暂停底栏
-- 新增专辑封面同步首帧初始化与缓存，彻底消除打开瞬间闪紫底
+### `2026-12-11 20:17:26` · 校验 `1740d56d` **（当前最新）**
+- Apple Music 歌词页 v2.6：修复自定义歌词视图「模糊强度」滑块（0.0~4.0）上限被封死在 4.8pt 导致拉高无变化的问题，现改为随滑块全行程动态缩放柔虚/深虚半径与防裁边边距（0.0 全清晰、1.5 Apple Music 原版景深、4.0 强虚化）并在每次显示时立即同步最新设置
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
