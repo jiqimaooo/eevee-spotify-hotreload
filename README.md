@@ -23,22 +23,23 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 18:43:09` |
+| **构建时间** | `2026-12-11 18:44:27` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `da656e16`（完整：`da656e161c364e65caceb68e4bd810d034a03c97c2fdf08c84c6d230fcdccab2`） |
-| **产物大小** | `5.13 MiB`（`5377552` bytes） |
-| **本次测试内容** | Apple Music 歌词页 v2 精修（极简纯歌词版）：彻底移除顶部封面歌名与底部全部播控/按钮，暂时隐藏翻译与拼音只留纯净歌词；用公开 API CIGaussianBlur 透明离屏纹理替代私有 CAFilter 彻底根治非当前行黑底块 Bug；严格物理约束歌词画布在顶栏下方绝不撞车；重构 Metal 空间分区域彩团流光背景告别灰雾 |
+| **SHA-256 校验** | `3e4c0477`（完整：`3e4c0477475403c96955c7ec09222c2b1d68483808bb5ab59fcbe52431d95864`） |
+| **产物大小** | `5.13 MiB`（`5377568` bytes） |
+| **本次测试内容** | 极简纯歌词页面 v2.1：彻底移除顶部封面歌名与底部所有播控按钮、隐藏翻译与拼音只留纯净歌词；用公开 CIGaussianBlur 透明离屏纹理彻底消除非当前行黑底块；歌词画布与顶栏物理隔离绝不重叠；升级 Metal 空间分区域彩团流光背景告别灰雾；新增设置项按系统语言自适应（简中/繁中/日/韩/英） |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 18:43:09` · 校验 `da656e16` **（当前最新）**
-- Apple Music 歌词页 v2 精修（极简纯歌词版）：彻底移除顶部封面歌名与底部全部播控/按钮，暂时隐藏翻译与拼音只留纯净歌词
-- 用公开 API CIGaussianBlur 透明离屏纹理替代私有 CAFilter 彻底根治非当前行黑底块 Bug
-- 严格物理约束歌词画布在顶栏下方绝不撞车
-- 重构 Metal 空间分区域彩团流光背景告别灰雾
+### `2026-12-11 18:44:27` · 校验 `3e4c0477` **（当前最新）**
+- 极简纯歌词页面 v2.1：彻底移除顶部封面歌名与底部所有播控按钮、隐藏翻译与拼音只留纯净歌词
+- 用公开 CIGaussianBlur 透明离屏纹理彻底消除非当前行黑底块
+- 歌词画布与顶栏物理隔离绝不重叠
+- 升级 Metal 空间分区域彩团流光背景告别灰雾
+- 新增设置项按系统语言自适应（简中/繁中/日/韩/英）
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
