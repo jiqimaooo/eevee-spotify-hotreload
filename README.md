@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#当前在线测试包">当前版本</a> · <a href="#最新更新记录">最新更新</a> · <a href="CHANGELOG.md">完整 Changelog</a> · <a href="#如何一起参与测试零重装-ipa-热更新">如何测试</a> · <a href="#第二步配置-ios-快捷指令2-秒一键热更新">快捷指令教程</a> · <a href="#english-guide">English</a>
+  <a href="#当前在线测试包">当前版本</a> · <a href="#最新更新记录">最新更新</a> · <a href="CHANGELOG.md">完整 Changelog</a> · <a href="#新手-3-步图文上手零重装-ipa-热更新">3 步图文上手</a> · <a href="#常见问题与排查-faq">常见翻车排查</a> · <a href="#english-guide">English</a>
 </p>
 
 > ⚡ **为什么来这里测试？**
@@ -23,18 +23,19 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 22:13:09` |
+| **构建时间** | `2026-12-11 23:43:48` |
 | **代码基线** | `cae4b76+未提交测试改动` |
 | **SHA-256 校验** | `d92007af`（完整：`d92007af19ec9e5232c83a5adbedcb2967d98ab2419902c42d41ba68f5c78aaf`） |
 | **产物大小** | `5.18 MiB`（`5428672` bytes） |
 | **本次测试内容** | 补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 Apple Music 歌词页；卡片正文采用非 UIControl 透明点击层保证播放页上下滑动完全顺畅，卡片顶部栏分享/翻译/降人声按钮照常可用 |
-| **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [一键导入快捷指令 (.shortcut)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
+| **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
+| **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 22:13:09` · 校验 `d92007af` **（当前最新）**
+### `2026-12-11 23:43:48` · 校验 `d92007af` **（当前最新）**
 - 补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 Apple Music 歌词页
 - 卡片正文采用非 UIControl 透明点击层保证播放页上下滑动完全顺畅，卡片顶部栏分享/翻译/降人声按钮照常可用
 
@@ -42,41 +43,80 @@
 
 ---
 
-## 如何一起参与测试（零重装 IPA 热更新）
+## 新手 3 步图文上手（零重装 IPA 热更新）
 
-推荐使用 **LiveContainer 模块文件夹 + iOS 快捷指令**：首次配置好一次性依赖后，以后每次更新都**不需要重新打包、重签名或重装 Spotify IPA**，手机点一下快捷指令 2 秒覆盖即生效，而且完全不影响你日常主力版 Spotify！
+推荐使用 **LiveContainer 模块文件夹 + 两款分工明确的 iOS 快捷指令**：首次装好环境后，以后每次更新都**不需要重新打包、重签名或重装 Spotify IPA**，点一下快捷指令 2 秒覆盖即生效，而且完全不影响你日常主力版 Spotify！
 
-### 第一步：一次性环境准备（LiveContainer 推荐方案）
+| 快捷指令 | 什么时候用 | 做什么 |
+| :--- | :--- | :--- |
+| [**① EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)<br>（首次一键安装与体检） | **仅第一次配置**，或遇到闪退 / 没生效想查错时点一下 | 自动校验目录位置 → 自动建 `EeveeSpotify` 文件夹 → 下载并 **SHA-256 校验解压** `InitDeps.zip` → 下载校验最新 `EeveeSpotify.dylib` → **5 项深层文件体检**。装完以后平时不用再点，可以直接删掉。 |
+| [**② EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut)<br>（日常 2 秒极速热更新） | **以后每次更新**直接点桌面图标即可 | 步骤极简清爽，免 Token：<1 KB 检测 `build-info.json` → 比对本地真实 SHA-256 → 有新包才弹窗显示改动并二次校验覆盖。（**此前已导入过的用户无需重装！**） |
 
-1. **安装原版未注入 Spotify IPA**：在 LiveContainer 中导入你自己的原版未注入 Spotify IPA（注：本仓库及主仓库均只提供开源插件产物，不分发闭源 Spotify `.ipa`）。
-2. **创建独立模块文件夹**：打开手机自带「文件」App → 进入 `我的 iPhone / LiveContainer / Tweaks/`，新建文件夹 `EeveeSpotify`。
-3. **放入一次性运行时依赖（一键下载）**：直接下载本仓库提供的一次性开源依赖包 [**InitDeps.zip**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip)（仅 1.9 MB，解压一次即可，后续热更新永远只需替换 `EeveeSpotify.dylib`），解压后把里面的 4 项直接放进 `LiveContainer/Tweaks/EeveeSpotify/` 目录中：
-   - `EeveeSwiftProtobuf.framework`
-   - `Orion.framework`（官方 `theos/orion` arm64/arm64e 运行时）
-   - `EeveeSpotify.bundle`（多语言与配置文件资源包）
-   - `KaraokeBackgroundShader.metallib`（卡拉 OK Metal 着色器）
-   - 第一次也可顺手把 [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) 放进该目录（或直接运行下面的快捷指令自动下载）。
-   - *说明：测试版 `EeveeSpotify.dylib` 已内置 `@loader_path` RPATH 并支持同目录自动加载 `.bundle` 与 `.metallib`，因此无需把插件注入 `.app` 内部。*
-4. **绑定模块文件夹**：打开 LiveContainer → 长按测试版 Spotify → 进入「设置」→「Tweak / 模块文件夹」→ 选择刚刚建好的 `EeveeSpotify` 文件夹即可。
-
-> **如果你使用越狱（Rootless）或其他独立 dylib 加载环境**：无需上述步骤，直接下载上方 [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) 替换对应路径下的原 `EeveeSpotify.dylib` 并重启 Spotify 即可。
+> 🌐 **国内网络环境提醒**：中国大陆网络访问 GitHub 直链（导入或运行快捷指令、下载依赖包/插件）时通常需要**先开启 VPN / 代理**。如提示「网络连接已中断」，请确认代理连接稳定或切换节点后重试。
 
 ---
 
-### 第二步：配置 iOS 快捷指令（智能版本检测 + SHA-256 校验 · 2 秒一键热更新）
+### 第 1 步：在 LiveContainer 中导入原版 Spotify IPA
 
-为了彻底避开 GitHub 匿名 API 限流（免 Token）与 CDN 旧缓存，本仓库使用固定滚动 Release（`latest`）直链 + `?t=<随机数>` 实时穿透缓存；每次运行先拉取不到 1 KB 的 `build-info.json` 与手机本地 `EeveeSpotify.dylib` 的真实 **SHA-256** 比对——**有新包才弹窗显示改动并询问更新，已是最新直接提示退出不浪费流量；下载后还会二次校验 SHA-256，确认无损才覆盖写入**。
+打开 LiveContainer → 点左上角 **`+`** 导入你自己的**原版未注入 Spotify IPA**（注：本仓库及主仓库均只提供开源插件产物，不分发闭源 Spotify `.ipa`）。导入完成后会看到绿色的 Spotify 卡片。
 
-#### 方式一：一键导入现成签名快捷指令（推荐）
-1. 在 iPhone Safari 中点击下载 [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut)，点开直接「添加快捷指令」；
-2. 打开该快捷指令编辑，仅需把下面 **2 处文件夹位置** 点选成 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`** 即可一劳永逸：
-   - 中段：`从路径 EeveeSpotify.dylib 获取 [文件夹] 中的文件`
-   - 末尾：`将 URL 的内容 存储到 [文件夹]`（子路径 `EeveeSpotify.dylib`）
+<p align="center">
+  <img src="docs/images/01-livecontainer-apps.png" width="320" alt="步骤 1 和 2：导入原版 Spotify IPA 与长按进入设置" />
+</p>
 
-> 🌐 **国内网络环境提示**：中国大陆网络访问 GitHub 下载直链及导入/运行快捷指令时可能需要先连接 VPN / 代理。如果你习惯让快捷指令自动开关代理，可在导入后自行在开头添加对应代理 App（如 Shadowrocket、Stash、Quantumult X 等）的「打开 VPN + 等待 2 秒」动作，并在末尾添加「关闭 VPN」动作。
+---
 
-#### 方式二：手动新建快捷指令（完整动作清单）
-在手机「快捷指令」App 新建快捷指令（可改名为 **「热更新」** 并添加到主屏幕），按顺序添加：
+### 第 2 步：运行「一键安装与体检」快捷指令（强烈推荐 · 告别手动解压翻车）
+
+1. 在 iPhone Safari 中点击下载并添加 [**EeveeSpotify-Setup.shortcut（首次一键安装与体检）**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)；
+2. 打开「快捷指令」App 直接点运行它（**无需进编辑器改任何步骤**）：
+   - 弹窗点「好」后，在系统文件夹选择器中依次进入 **`我的 iPhone → LiveContainer → Tweaks`**，然后点右上角「打开」（如果你之前已经建好了 `EeveeSpotify` 文件夹，直接选 `EeveeSpotify` 也可以）；
+   - 快捷指令会自动检测你选的位置对不对（自动拦截 `iCloud 云盘` 或非 `Tweaks` 目录）、自动创建 `EeveeSpotify` 文件夹、自动下载并 **SHA-256 校验解压** `InitDeps.zip`、自动下载并校验最新 `EeveeSpotify.dylib`；
+   - 最后自动执行 **5 项深层文件体检**，看到弹窗显示 **`✅ 5/5 项校验通过`** 即代表文件位置与完整性 100% 正确！
+
+#### ✅ 正确目录外观对照（给手动解压或核对的同学看）
+装好后打开手机「文件」App 进入 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify/`**，里面应该**有且仅有以下 5 项**（如图）：
+
+<p align="center">
+  <img src="docs/images/02-folder-contents.png" width="320" alt="正确目录路径与 5 项文件对照" />
+</p>
+
+<details>
+<summary>👉 如果不想用安装快捷指令，点此展开「手动下载解压步骤」</summary>
+
+1. 打开手机自带「文件」App → 进入 **`我的 iPhone / LiveContainer / Tweaks/`**，新建文件夹命名为 `EeveeSpotify`（注意大小写，**不要放在 iCloud 云盘**）；
+2. 下载一次性开源依赖包 [**InitDeps.zip**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip)（约 `1.9 MB`），在手机「文件」App 中点击解压；
+3. **重点防踩坑**：iOS「文件」App 解压后会自动包一层 `InitDeps` 文件夹，**请点进 `InitDeps` 文件夹里面**，把里面的 4 项（`EeveeSwiftProtobuf.framework`、`Orion.framework`、`EeveeSpotify.bundle`、`KaraokeBackgroundShader.metallib`）**直接移动**到 `LiveContainer/Tweaks/EeveeSpotify/` 下，**切勿把 `InitDeps` 文件夹本身整层塞进去**！
+4. 下载最新的 [**EeveeSpotify.dylib**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib)（约 `5.2 MB`）同样放进 `LiveContainer/Tweaks/EeveeSpotify/`，确认一共 5 项且与上图一致即可。
+
+</details>
+
+---
+
+### 第 3 步：在 LiveContainer 中绑定模块文件夹并配置日常热更新
+
+1. 回到 LiveContainer 的「App」页，**长按 Spotify 卡片** → 点「设置」→ 点 **「模块文件夹」** → 选择刚刚建好的 **`EeveeSpotify`**（只需绑定这一次，以后永不用改！）：
+
+<p align="center">
+  <img src="docs/images/03-livecontainer-bind.png" width="320" alt="步骤 3：在 LiveContainer 中绑定 EeveeSpotify 模块文件夹" />
+</p>
+
+2. 返回点绿色 **「启动」** 打开测试版 Spotify，进设置即可看到 EeveeSpotify！
+3. **配置日常 2 秒极速热更新**（以后每次有新测试包就点这个）：
+   - 在 iPhone Safari 点击导入 [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut)；
+   - 打开该快捷指令编辑，把下面 **2 处文件夹位置** 点选成 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`** 即可一劳永逸（可添加到主屏幕改名为「热更新」）：
+     - 中段：`从路径 EeveeSpotify.dylib 获取 [文件夹] 中的文件`
+     - 末尾：`将 URL 的内容 存储到 [文件夹]`（子路径 `EeveeSpotify.dylib`）
+   - 以后更新只需：**点桌面「热更新」** → 看弹窗改动点「好」→ **上滑彻底划掉测试版 Spotify 后台重开**即生效！
+
+> 💡 **进阶技巧（国内用户自动开关 VPN）**：`EeveeSpotify-HotReload.shortcut` 刻意保持极简清爽，如果你习惯让快捷指令自动连代理，导入后可在最开头加上你常用代理 App（如 Shadowrocket、Stash、Quantumult X 等）的「打开 VPN + 等待 2 秒」，末尾加「关闭 VPN」即可。
+
+> **如果你使用越狱（Rootless）或其他独立 dylib 加载环境**：无需 LiveContainer，直接下载上方 [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) 替换原动态库并重启 Spotify 即可。
+
+<details>
+<summary>🛠️ 想手动从零新建「日常热更新」快捷指令？点此展开完整动作清单</summary>
+
+在手机「快捷指令」App 新建快捷指令，按顺序添加：
 
 1. **随机数字**：范围 `1` 到 `999999`（拼接 `?t=` 穿透缓存）
 2. **获取 URL 内容**（先拉取不到 1 KB 的版本元数据）：
@@ -103,15 +143,47 @@
         - **显示通知**：`EeveeSpotify 热更新完成（[short_sha256]）` / `SHA-256 校验通过！划掉 Spotify 后台重开即可生效。`
         - **否则**：**显示提醒** `下载校验失败，未覆盖原文件，请检查网络后重试。`
 
-### 日常测试流程
-1. 点桌面 **「热更新」** 快捷指令 → 无新包直接提示已是最新；有新包则预览改动说明，点「好」2 秒完成下载校验并覆盖；
-2. 上滑彻底划掉测试版 Spotify 后台 → 重新打开即可体验最新改动！
+</details>
+
+---
+
+## 常见问题与排查（FAQ）
+
+<details>
+<summary><b>Q1：我手动解压 InitDeps.zip 后，为什么看着和教程写的内容不一样？</b></summary>
+
+常见有 4 个原因，**最省事的解决方式是直接运行一遍 [① EeveeSpotify-Setup.shortcut](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) 自动校验解压修复**：
+1. **iOS 自带「文件」App 自动多套了一层 `InitDeps` 文件夹**：请点进 `InitDeps` 里面把 4 项搬到 `EeveeSpotify/` 根目录，别把 `InitDeps` 整层塞进去；
+2. **`.bundle` 显示为白色单文件图标**：iOS「文件」App 把 `EeveeSpotify.bundle` 识别为软件包（白纸 `BUNDLE` 图标，点不开）完全正常，如上图所示；
+3. **用了第三方解压软件（如解压专家等）**：第三方工具会把 `.bundle` 展开成 60 多个 `.lproj/Localizable.strings` 文件让人看花眼，请改用自带「文件」App 或直接用本仓库的「一键安装快捷指令」；
+4. **网络中断下成了残缺压缩包**：如果下载下来的 `InitDeps.zip` 不足 `1.9 MB`，解压就会残缺报错。使用「一键安装快捷指令」会自动校验完整 **SHA-256**，下坏了会自动拦截不会写入脏文件。
+
+</details>
+
+<details>
+<summary><b>Q2：运行快捷指令提示「网络连接已中断」或「检测更新失败」怎么办？</b></summary>
+
+GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / `objects.githubusercontent.com`。中国大陆网络环境下请：
+1. 确认已开启 VPN / 代理，且代理规则覆盖 GitHub 及 `githubusercontent.com`；
+2. 若刚打开代理就立刻点快捷指令，可能握手尚未稳定，等 2 秒重试或换一个节点即可。
+
+</details>
+
+<details>
+<summary><b>Q3：装完打开 Spotify 没看到 EeveeSpotify 设置，或者启动闪退怎么办？</b></summary>
+
+1. 直接运行一次 [**① EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)，让它自动做 5 项深层体检，看是否全部 **`5/5 项校验通过`**；
+2. 确认 LiveContainer 里长按测试版 Spotify → 设置 → **模块文件夹**已选中 `EeveeSpotify`（参考第 3 步截图）；
+3. 确认模块文件夹在 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`**（本地目录），不要放在 `iCloud 云盘`；
+4. 上滑卡片**彻底划掉 Spotify 后台**后重新从 LiveContainer 启动。
+
+</details>
 
 ---
 
 ## 反馈问题
 
-非常欢迎一起帮忙挑刺和反馈！测试中如果遇到浅色/深色模式错位、液态玻璃异常或交互问题，请前往主仓库 [**Issues**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues) 提交，建议附上：
+非常欢迎一起帮忙挑刺和反馈！测试中如果遇到浅色/深色模式错位、液态玻璃异常、歌词动效或交互问题，请前往主仓库 [**Issues**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues) 提交，建议附上：
 - 问题页面截图或简短录屏；
 - 手机型号、iOS 版本，以及当前开关状态（深色/浅色/跟随系统、液态玻璃开/关）；
 - 快捷指令弹窗里显示的 **构建时间** 与 **校验码（前 8 位）**，方便精准定位到对应测试构建。
@@ -123,22 +195,22 @@
 > ⚡ **Fast-Track Dev Testing Channel** for [EeveeSpotifyReincarnated (jiqimaooo's Fork)](https://github.com/jiqimaooo/EeveeSpotifyReincarnated).
 > New UI fixes and tweaks are pushed here immediately as a standalone rootless `EeveeSpotify.dylib` before reaching stable releases. See [**CHANGELOG.md**](CHANGELOG.md) for every hot-reload update's details. For daily stable use, grab the latest `.deb` from [Stable Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest).
 
-### Zero-Reinstall Hot-Reload Setup (LiveContainer)
-1. Install a stock (unmodified) Spotify IPA in **LiveContainer** (no closed-source `.ipa` is distributed here).
-2. Create folder `On My iPhone / LiveContainer / Tweaks / EeveeSpotify/`, download and unzip the one-time open-source runtime bundle [**InitDeps.zip**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) (1.9 MB — contains `EeveeSwiftProtobuf.framework`, `Orion.framework`, `EeveeSpotify.bundle`, and `KaraokeBackgroundShader.metallib`) directly into that folder. The test `.dylib` ships with `@loader_path` RPATH and loads `.bundle` / `.metallib` directly from its own directory.
-3. In LiveContainer, assign the `EeveeSpotify` tweak folder to your test Spotify app.
+### Two Purpose-Built iOS Shortcuts (Zero Re-Sign · SHA-256 Verified · No Token)
+1. **First-Time Setup & Health Check**: [**EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)
+   - Run once for initial setup (or anytime to diagnose missing/misplaced files).
+   - Prompts you to pick `On My iPhone / LiveContainer / Tweaks` (or an existing `EeveeSpotify` folder), rejects wrong paths (like iCloud Drive or Downloads), creates `EeveeSpotify/` automatically, downloads & SHA-256 verifies & extracts `InitDeps.zip` (`EeveeSwiftProtobuf.framework`, `Orion.framework`, `EeveeSpotify.bundle`, `KaraokeBackgroundShader.metallib`), installs the latest `EeveeSpotify.dylib`, and runs a 5-item deep verification check.
+2. **Daily 2-Second Hot-Reload**: [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut)
+   - Lightweight daily updater (existing users do not need to re-import).
+   - Bind the two folder pickers (`Get File` & `Save File`) to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`. Checks `< 1 KB` `build-info.json` against your local `EeveeSpotify.dylib` SHA-256, previews changelogs on new builds, verifies SHA-256 after download, and overwrites safely.
 
-### iOS Shortcut Setup (Smart Update Check · SHA-256 Verified · No Token)
-- **One-Click Import (Recommended)**: Download [**EeveeSpotify-HotReload.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) on iPhone Safari, add it to Shortcuts, then bind the two folder pickers (`Get File` & `Save File`) to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`.
-- **Network Note**: In regions with restricted access to GitHub (e.g., Mainland China), please enable a VPN/proxy before running the shortcut (you can optionally add your proxy app's Start/Stop VPN actions at the beginning and end of the shortcut).
-- **How It Works**:
-  1. Generates a **Random Number** (`1`–`999999`) and fetches `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json?t=[Random Number]` (< 1 KB).
-  2. Converts the `application/octet-stream` payload via **Get Text from Input** → **Get Dictionary from Input**, and reads `sha256`, `short_sha256`, `time`, and `note`.
-  3. Computes the local `EeveeSpotify.dylib` **SHA256** hash (**Get File from Folder** with *Error If Not Found = OFF* → **Generate Hash: SHA256**).
-  4. If the hashes match, alerts **"Already Up to Date"** and exits without downloading.
-  5. Otherwise, shows a confirmation alert with build time & changelog (**Cancel** aborts, **OK** downloads `https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib?t=[Random Number]`), verifies the downloaded file's **SHA256** against the server hash, overwrites `EeveeSpotify.dylib`, and posts a completion notification.
+### 3-Step LiveContainer Setup
+1. Import a stock (unmodified) Spotify IPA into **LiveContainer** (no closed-source `.ipa` is distributed here).
+2. Run [**EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) and select `On My iPhone / LiveContainer / Tweaks` until you see **5/5 verified**.
+3. Long-press Spotify in LiveContainer → **Settings** → **Tweak Folder** → select `EeveeSpotify`, then launch Spotify. For future updates, tap **EeveeSpotify-HotReload**, force-quit Spotify, and relaunch.
 
-Force-quit and relaunch Spotify after updating. Please report findings with screenshots and the build SHA at [Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues).
+> **Network Note**: In regions with restricted access to GitHub (e.g., Mainland China), please enable a VPN/proxy before running the shortcuts.
+
+Please report findings with screenshots and the build SHA at [Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues).
 
 ---
 

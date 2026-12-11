@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-11 22:13:09",
+  "time": "2026-12-11 23:43:48",
   "baseline": "cae4b76+未提交测试改动",
   "sha256": "d92007af19ec9e5232c83a5adbedcb2967d98ab2419902c42d41ba68f5c78aaf",
   "short_sha256": "d92007af",
@@ -9,5 +9,8 @@
   "changes": [
     "补全接管原生全屏歌词的所有入口：点击原生歌词卡片正文、底部显示歌词按钮、播放页内嵌单行歌词及 spotify:lyrics:fullscreen 导航路由全部零闪烁直通自定义 Apple Music 歌词页",
     "卡片正文采用非 UIControl 透明点击层保证播放页上下滑动完全顺畅，卡片顶部栏分享/翻译/降人声按钮照常可用"
-  ]
+  ],
+  "init_deps_sha256": "6b2a441c60767699c0e0b1dfa34825e2ea86e72ba9bbd770703fce80f0c0cb93",
+  "init_deps_size_bytes": 1950644,
+  "init_deps_url": "https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip"
 }
