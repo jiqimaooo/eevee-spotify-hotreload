@@ -56,12 +56,15 @@
 
 ---
 
-### 第 1 步：在 LiveContainer 中导入原版 Spotify IPA
+### 第 1 步：在 LiveContainer 中导入纯原版未注入 Spotify IPA
 
-打开 LiveContainer → 点左上角 **`+`** 导入你自己的**原版未注入 Spotify IPA**（注：本仓库及主仓库均只提供开源插件产物，不分发闭源 Spotify `.ipa`）。导入完成后会看到绿色的 Spotify 卡片。
+打开 LiveContainer → 点左上角 **`+`** 导入你自己的**纯原版、未注入任何插件的 Spotify IPA**（注：本仓库及主仓库均只提供开源插件产物，不分发闭源 Spotify `.ipa`）。导入完成后会看到绿色的 Spotify 卡片。
+
+> ⚠️ **务必确认是「纯原版未注入」的 Spotify IPA！**
+> **切勿导入已经注入过 EeveeSpotify 或其他修改版/整合版的 Spotify IPA**——因为本方案会通过 LiveContainer 的「模块文件夹」动态加载最新版 `EeveeSpotify.dylib`，如果 IPA 本身已经内置了旧版插件，会造成**双份插件重复注入冲突**，轻则功能/界面异常、配置错乱，重则直接启动闪退！
 
 <p align="center">
-  <img src="docs/images/01-livecontainer-apps.png" width="320" alt="步骤 1 和 2：导入原版 Spotify IPA 与长按进入设置" />
+  <img src="docs/images/01-livecontainer-apps.png" width="320" alt="步骤 1 和 2：导入纯原版未注入 Spotify IPA 与长按进入设置" />
 </p>
 
 ---
@@ -170,12 +173,13 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 </details>
 
 <details>
-<summary><b>Q3：装完打开 Spotify 没看到 EeveeSpotify 设置，或者启动闪退怎么办？</b></summary>
+<summary><b>Q3：装完打开 Spotify 没看到 EeveeSpotify 设置，或者界面异常 / 启动闪退怎么办？</b></summary>
 
-1. 直接运行一次 [**① EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)，让它自动做 5 项深层体检，看是否全部 **`5/5 项校验通过`**；
-2. 确认 LiveContainer 里长按测试版 Spotify → 设置 → **模块文件夹**已选中 `EeveeSpotify`（参考第 3 步截图）；
-3. 确认模块文件夹在 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`**（本地目录），不要放在 `iCloud 云盘`；
-4. 上滑卡片**彻底划掉 Spotify 后台**后重新从 LiveContainer 启动。
+1. **先确认导入的是不是「纯原版未注入」的 Spotify IPA**：如果导入的是已经内置过 EeveeSpotify 或其他插件的修改版 IPA，再挂模块文件夹会双份重复注入导致冲突或闪退，请删除后重新导入纯原版脱壳 IPA；
+2. 直接运行一次 [**① EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)，让它自动做 5 项深层体检，看是否全部 **`5/5 项校验通过`**；
+3. 确认 LiveContainer 里长按测试版 Spotify → 设置 → **模块文件夹**已选中 `EeveeSpotify`（参考第 3 步截图）；
+4. 确认模块文件夹在 **`我的 iPhone / LiveContainer / Tweaks / EeveeSpotify`**（本地目录），不要放在 `iCloud 云盘`；
+5. 上滑卡片**彻底划掉 Spotify 后台**后重新从 LiveContainer 启动。
 
 </details>
 
@@ -204,7 +208,8 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
    - Bind the two folder pickers (`Get File` & `Save File`) to `On My iPhone / LiveContainer / Tweaks / EeveeSpotify`. Checks `< 1 KB` `build-info.json` against your local `EeveeSpotify.dylib` SHA-256, previews changelogs on new builds, verifies SHA-256 after download, and overwrites safely.
 
 ### 3-Step LiveContainer Setup
-1. Import a stock (unmodified) Spotify IPA into **LiveContainer** (no closed-source `.ipa` is distributed here).
+1. Import a **clean, stock (unmodified / uninjected)** Spotify IPA into **LiveContainer** (no closed-source `.ipa` is distributed here).
+   - **Important**: Do **not** use an IPA that already has EeveeSpotify or other tweaks pre-injected — loading `EeveeSpotify.dylib` via LiveContainer's Tweak Folder on top of a pre-injected IPA will cause duplicate-injection conflicts, UI glitches, or startup crashes.
 2. Run [**EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) and select `On My iPhone / LiveContainer / Tweaks` until you see **5/5 verified**.
 3. Long-press Spotify in LiveContainer → **Settings** → **Tweak Folder** → select `EeveeSpotify`, then launch Spotify. For future updates, tap **EeveeSpotify-HotReload**, force-quit Spotify, and relaunch.
 
