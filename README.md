@@ -23,21 +23,23 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 18:54:20` |
+| **构建时间** | `2026-12-11 18:58:56` |
 | **代码基线** | `cae4b76+未提交测试改动` |
-| **SHA-256 校验** | `69903f2b`（完整：`69903f2b626c9a4b01f838166daa2d3f4e50da99f9a1c666ba59c315fbf78e3b`） |
+| **SHA-256 校验** | `627fed82`（完整：`627fed82831e6bc8a4559d37c06e9d43e2b04d09a08fe3e241fd1ee0f840fe8e`） |
 | **产物大小** | `5.13 MiB`（`5377536` bytes） |
-| **本次测试内容** | Apple Music 歌词页 v2.2 三连修复：1）修复点击歌词跳回 0:00（反汇编实锤改调 SPTEsperantoPlayer 单参 seekTo: 并将四参 creatorTimestampPositionMs 修正为 -1.0）；）重构 CJK 逐字拆解与独立丝滑微抬曲线，彻底消除一排一排跳动实现真正逐字顺滑扫亮；）移除背景白雾大阴影、激活行瞬间隐藏模糊底片并取消滚动/高亮切换时的整屏背景明暗跳变，高亮精准聚焦在字形本身 |
+| **本次测试内容** | Apple Music 歌词页 v2.3 同曲录屏 1:1 精调：1）新增 360ms 滚动提前量，上一句结束即提前滚到位停稳再卡点逐字亮起；）升级双级透明 CIGaussianBlur（1.6pt 柔虚 + 4.8pt 深虚）实现真渐进大光圈景深；）按原版比例提升字号（31.5/33.5pt）、收紧段距与微提黄金焦区；）加宽羽化扫光边缘至 0.56× 并回调未唱亮度至 0.42；）放大流光光团尺度与 Kawase 柔化步长 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 18:54:20` · 校验 `69903f2b` **（当前最新）**
-- Apple Music 歌词页 v2.2 三连修复：1）修复点击歌词跳回 0:00（反汇编实锤改调 SPTEsperantoPlayer 单参 seekTo: 并将四参 creatorTimestampPositionMs 修正为 -1.0）
-- ）重构 CJK 逐字拆解与独立丝滑微抬曲线，彻底消除一排一排跳动实现真正逐字顺滑扫亮
-- ）移除背景白雾大阴影、激活行瞬间隐藏模糊底片并取消滚动/高亮切换时的整屏背景明暗跳变，高亮精准聚焦在字形本身
+### `2026-12-11 18:58:56` · 校验 `627fed82` **（当前最新）**
+- Apple Music 歌词页 v2.3 同曲录屏 1:1 精调：1）新增 360ms 滚动提前量，上一句结束即提前滚到位停稳再卡点逐字亮起
+- ）升级双级透明 CIGaussianBlur（1.6pt 柔虚 + 4.8pt 深虚）实现真渐进大光圈景深
+- ）按原版比例提升字号（31.5/33.5pt）、收紧段距与微提黄金焦区
+- ）加宽羽化扫光边缘至 0.56× 并回调未唱亮度至 0.42
+- ）放大流光光团尺度与 Kawase 柔化步长
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
