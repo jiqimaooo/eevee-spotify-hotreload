@@ -23,21 +23,20 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **构建时间** | `2026-12-11 09:52:32` |
-| **代码基线** | `6d50235` |
-| **SHA-256 校验** | `7587039d`（完整：`7587039d078e2472319ef230c0f5c3b0b09fa7916e690abf305b652f12e48976`） |
+| **构建时间** | `2026-12-11 12:44:22` |
+| **代码基线** | `3c32050+未提交测试改动` |
+| **SHA-256 校验** | `44914451`（完整：`44914451b0bf399d4849dcc35e299758e9f09e6ab5dd550cfdf80609150f85a4`） |
 | **产物大小** | `5.06 MiB`（`5305760` bytes） |
-| **本次测试内容** | 同步 Master (6d50235) 正式基线：首页滚动与切换 Tab 全面性能优化（主题引擎快路径/位掩码缓存/单帧拓扑缓存、UserDefault 内存缓存 5x 提速、液态玻璃与页面热路径降载）；完善浅色个人资料添加歌单页与个人中心/搜索筛选标签适配；修复融合底栏开关侧边栏偏移及非通透底栏状态横幅过渡背景 |
+| **本次测试内容** | 修复浅色模式下点击左上角头像打开侧边栏闪退问题（移除 viewDidLoad 中提前修改 overrideUserInterfaceStyle 引发的约束异常并增加重入守卫）；补齐浅色与深色模式双向切换冷启动同步还原逻辑 |
 | **直链下载** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
 ---
 
 ## 最新更新记录
 
-### `2026-12-11 09:52:32` · 校验 `7587039d` **（当前最新）**
-- 同步 Master (6d50235) 正式基线：首页滚动与切换 Tab 全面性能优化（主题引擎快路径/位掩码缓存/单帧拓扑缓存、UserDefault 内存缓存 5x 提速、液态玻璃与页面热路径降载）
-- 完善浅色个人资料添加歌单页与个人中心/搜索筛选标签适配
-- 修复融合底栏开关侧边栏偏移及非通透底栏状态横幅过渡背景
+### `2026-12-11 12:44:22` · 校验 `44914451` **（当前最新）**
+- 修复浅色模式下点击左上角头像打开侧边栏闪退问题（移除 viewDidLoad 中提前修改 overrideUserInterfaceStyle 引发的约束异常并增加重入守卫）
+- 补齐浅色与深色模式双向切换冷启动同步还原逻辑
 
 > 📋 查看更多历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
