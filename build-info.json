@@ -1,13 +1,13 @@
 {
-  "time": "2026-12-12 15:01:51",
-  "baseline": "78af715",
-  "sha256": "f8ceb43f7850b538825eeda13927d486b331c6148e7bb9cbbf52b43919073f90",
-  "short_sha256": "f8ceb43f",
-  "size_bytes": 5480192,
+  "time": "2026-12-12 18:51:22",
+  "baseline": "b7c3a1b+未提交测试改动",
+  "sha256": "40a97e0f39d88f2c31a0f84eeec6073ab14893524d4bcd3e9907fcc2786a4503",
+  "short_sha256": "40a97e0f",
+  "size_bytes": 5480208,
   "size_mib": "5.23",
-  "note": "\n· 支持在第三方歌词源查不到歌曲时自动接入 Spotify 原生歌词，统一进入 Apple Music 风格自定义歌词页",
+  "note": "\n· 补齐均衡器、耳机校正、倍速与音调、主页栏目隐藏及下载管理等设置项的简繁体中文翻译",
   "changes": [
-    "支持在第三方歌词源查不到歌曲时自动接入 Spotify 原生歌词，统一进入 Apple Music 风格自定义歌词页"
+    "补齐均衡器、耳机校正、倍速与音调、主页栏目隐藏及下载管理等设置项的简繁体中文翻译"
   ],
   "init_deps_sha256": "6b2a441c60767699c0e0b1dfa34825e2ea86e72ba9bbd770703fce80f0c0cb93",
   "init_deps_size_bytes": 1950644,
