@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试** |
-| **构建时间** | `2026-12-12 12:18:48` |
-| **代码基线** | `ba9e6d1` |
-| **SHA-256 校验** | `a47f1b79`（完整：`a47f1b793489897e0bc890e1921304787a263ab3dfa1a5562208c6aaca7d6339`） |
-| **产物大小** | `5.21 MiB`（`5462512` bytes） |
+| **构建时间** | `2026-12-12 12:28:38` |
+| **代码基线** | `37e962e` |
+| **SHA-256 校验** | `76f74568`（完整：`76f7456844cdf7b11ccfbb7278441eac15e41386d2e0bf3abeb1632265f347e0`） |
+| **产物大小** | `5.21 MiB`（`5463312` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,11 +37,10 @@
 
 > 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.0`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-12 12:18:48` · 校验 `a47f1b79`）
+### 🔧 本次构建改动与修复（`2026-12-12 12:28:38` · 校验 `76f74568`）
 
-- 1:1 复刻 iOS 原生 Apple Music 歌词物理方程：普通英文词（<1.0s 或 >7 字母）与全部伴唱彻底不拆字，整词一体走原版 2s 阻尼弹簧柔浮（mass=1, k=14, c=7）
-- 仅真正 ≥1.0s 且 ≤7 字母的拖腔长音启用原版临界阻尼耦合波（40% 紧密错落、零初速度起步、相邻字母高差 <0.7pt）+ 对称横向呼吸舒展（translateX 让整词浑然一体）+ 克制 0.40 上限柔白辉光
-- 中/日文歌词走原版超缓弹簧与 0.32em 干净扫光羽化，彻底告别蹦字生硬感
+- 彻底根治单词上浮与长音波动时的视觉抖动：活跃行改为 3.75x 超采样固定透明字形纹理（CGImage）+ 高质量亚像素双线性插值与 clip(to:mask:) 渐进扫光（彻底绕开 CoreText 逐帧像素量化与字体 hinting 闪烁，行静止自动释放缓存）
+- 同步新增播放时钟 ±45ms 锁相防抖与亚毫秒 Double 连续时间轴，120Hz 全程如丝绸般纹丝不抖
 
 ### 🆕 最近的新功能（待发 `v8.0.0`）
 
@@ -52,6 +51,7 @@
 
 ### 🛠️ 本轮累计修复（较正式版 `v7.5.1.7`）
 
+- 彻底消除逐词与长音波动时的文字像素抽动与微小回跳抖动：改为 3.75x 超采样固定字形纹理亚像素高质量双线性渲染（关闭 CoreText 像素量化，静止自动释放内存）+ 播放时钟 ±45ms 锁相防抖与亚毫秒 Double 连续时间轴
 - 修复带括号伴唱/和声歌词（如《Hello》高潮段）展开与收起时冻结相邻行波浪弹簧并发生高度溢出、导致上下两行歌词重叠的问题
 - 修复无时间轴 / 无法滚动歌词且含 Canvas 视频动图背景时回退到 Spotify 旧版半透明原生歌词页的问题
 - 修复连接 HomePod (AirPlay) 播放时手机自定义歌词比实际发声快约 1.5–2 秒的不同步问题
@@ -239,6 +239,7 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 - Streamlined localized lyrics settings with full-range adjustable Blur Intensity (default 1.5, 0.0–4.0) and built-in localization fallback
 
 **Recent Fixes:**
+- Eliminated glyph pixel jitter and micro-stuttering during word lift/wave animations via supersampled fixed glyph sprite bilinear rendering and a phase-locked sub-millisecond playback clock stabilizer
 - Fixed overlapping lyric lines when parenthesized background harmony vocals expand/collapse rapidly (e.g. dense chorus sections)
 - Fixed unsynced/non-scrolling lyrics on Canvas tracks falling back to Spotify's translucent native lyrics page
 - Fixed custom lyrics running ~1.5–2s ahead of acoustic playback when streaming to HomePod over AirPlay
