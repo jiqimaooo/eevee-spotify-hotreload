@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试** |
-| **构建时间** | `2026-12-12 00:57:14` |
-| **代码基线** | `2c8128a` |
-| **SHA-256 校验** | `92ad8f33`（完整：`92ad8f3326c5de235f5b37395d9a63ae9833113223b29a96c9ad21c40919ba95`） |
-| **产物大小** | `5.19 MiB`（`5445936` bytes） |
+| **构建时间** | `2026-12-12 11:02:54` |
+| **代码基线** | `b2afc75` |
+| **SHA-256 校验** | `f4437c7b`（完整：`f4437c7bfec3c268f91c3831317122533324bdfac6b393d722ab7c713c92b518`） |
+| **产物大小** | `5.19 MiB`（`5445952` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,10 +37,10 @@
 
 > 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.0`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-12 00:57:14` · 校验 `92ad8f33`）
+### 🔧 本次构建改动与修复（`2026-12-12 11:02:54` · 校验 `f4437c7b`）
 
-- 支持无时间轴/无法滚动的静态歌词统一进入 Apple Music 流光背景静态阅读模式（彻底告别有 Canvas 视频动图歌曲回退旧版半透明原生歌词页，所有行清晰展示、支持 120Hz 自由惯性滑动且点击不误跳 0:00）
-- 新增 HomePod (AirPlay) 与蓝牙全自动音频延迟补偿引擎（零新增开关，实时监听 AVAudioSession 路由与系统实测 outputLatency 并辅以 AirPlay 2 基准兜底与 Spotify Connect 远控守卫，平滑对齐扬声器发声时刻且点击歌词跳转零倒退）
+- 修复带括号伴唱/和声歌词（如《Hello》高潮段）展开与收起时冻结相邻行波浪弹簧并发生高度溢出、导致上下两行歌词重叠的问题
+- 伴唱展开高度变更改为同帧刚性平移传导、增加独立裁切容器与舒适行距，并随父行失焦柔化退场
 
 ### 🆕 最近的新功能（待发 `v8.0.0`）
 
@@ -51,6 +51,7 @@
 
 ### 🛠️ 本轮累计修复（较正式版 `v7.5.1.7`）
 
+- 修复带括号伴唱/和声歌词（如《Hello》高潮段）展开与收起时冻结相邻行波浪弹簧并发生高度溢出、导致上下两行歌词重叠的问题
 - 修复无时间轴 / 无法滚动歌词且含 Canvas 视频动图背景时回退到 Spotify 旧版半透明原生歌词页的问题
 - 修复连接 HomePod (AirPlay) 播放时手机自定义歌词比实际发声快约 1.5–2 秒的不同步问题
 - 修复迷你播放器与下方歌单 / 列表歌曲重合时的点击穿透误点问题（覆盖滚动折叠下沉、底部横幅上抬及胶囊内部间隙，并同步加固折叠圆钮与液态玻璃底栏防穿透）
@@ -237,6 +238,7 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 - Streamlined localized lyrics settings with full-range adjustable Blur Intensity (default 1.5, 0.0–4.0) and built-in localization fallback
 
 **Recent Fixes:**
+- Fixed overlapping lyric lines when parenthesized background harmony vocals expand/collapse rapidly (e.g. dense chorus sections)
 - Fixed unsynced/non-scrolling lyrics on Canvas tracks falling back to Spotify's translucent native lyrics page
 - Fixed custom lyrics running ~1.5–2s ahead of acoustic playback when streaming to HomePod over AirPlay
 - Fixed mini player tap-through onto underlying playlist / track rows across collapsed dock, banner-lifted states, and capsule gaps
