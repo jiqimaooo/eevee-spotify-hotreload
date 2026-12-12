@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试** |
-| **构建时间** | `2026-12-12 11:58:54` |
-| **代码基线** | `d950902` |
-| **SHA-256 校验** | `42ca7249`（完整：`42ca724965cb0445aa00395f349dfc4733664cfc100624609faa17106f284713`） |
-| **产物大小** | `5.21 MiB`（`5462528` bytes） |
+| **构建时间** | `2026-12-12 12:18:48` |
+| **代码基线** | `ba9e6d1` |
+| **SHA-256 校验** | `a47f1b79`（完整：`a47f1b793489897e0bc890e1921304787a263ab3dfa1a5562208c6aaca7d6339`） |
+| **产物大小** | `5.21 MiB`（`5462512` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,15 +37,15 @@
 
 > 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.0`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-12 11:58:54` · 校验 `42ca7249`）
+### 🔧 本次构建改动与修复（`2026-12-12 12:18:48` · 校验 `a47f1b79`）
 
-- 1:1 复刻 Apple Music 长音逐字符波浪起伏动效：长音单词按精确字距拆分为字符级行进波（如水面波浪般从左到右依次微浮起与微弹性放大，短词保持克制丝滑）
-- 升级宽羽化连续扫光与已亮字形双层柔白辉光（未扫到暗部绝不提前闪白，唱完带 360ms 余韵柔落）
-- 主唱画布外扩 14pt 无切边呼吸边距，120Hz 零掉帧零裁切
+- 1:1 复刻 iOS 原生 Apple Music 歌词物理方程：普通英文词（<1.0s 或 >7 字母）与全部伴唱彻底不拆字，整词一体走原版 2s 阻尼弹簧柔浮（mass=1, k=14, c=7）
+- 仅真正 ≥1.0s 且 ≤7 字母的拖腔长音启用原版临界阻尼耦合波（40% 紧密错落、零初速度起步、相邻字母高差 <0.7pt）+ 对称横向呼吸舒展（translateX 让整词浑然一体）+ 克制 0.40 上限柔白辉光
+- 中/日文歌词走原版超缓弹簧与 0.32em 干净扫光羽化，彻底告别蹦字生硬感
 
 ### 🆕 最近的新功能（待发 `v8.0.0`）
 
-- 1:1 复刻 Apple Music 沉浸式自定义歌词页：120Hz 原生 UIKit 引擎、逐字宽羽化扫光、长音单词逐字符行进波浪起伏与微弹性放大、已亮字形双层柔白辉光（14pt 无切边呼吸画布）、弹簧波浪级联滚动（360ms 提前量丝滑停稳）、长间奏三点呼吸动画、对唱右对齐与伴唱展开、封面多 Pass Metal 动态流光背景（极简纯净全屏，无多余顶底按钮遮挡）
+- 1:1 复刻 Apple Music 沉浸式自定义歌词页：120Hz 原生 UIKit 引擎、严格对齐 iOS 原生歌词物理参数（普通词与中文 2s 阻尼弹簧柔浮不拆字、仅 ≥1.0s 且 ≤7 字母拖腔启用临界阻尼耦合波 + 横向呼吸舒展 + 0.40 上限克制柔白光晕）、0.75em 宽羽化丝绸扫光、弹簧波浪级联滚动、长间奏三点呼吸动画、对唱右对齐与伴唱展开、封面多 Pass Metal 动态流光背景
 - 全入口零闪烁接管原生全屏歌词（含无时间轴静态歌词）：点击歌词胶囊、原生歌词卡片正文、放大按钮及播放页内嵌单行歌词，无论逐字、逐行还是无滚动纯文本歌词，均统一进入 Apple Music 流光背景页（无时间轴歌词自动切换清晰自由滚动阅读模式，彻底告别旧版半透明 Canvas 遮罩），同时保留原生顶栏分享 / 翻译 / 降人声按钮
 - HomePod (AirPlay) & 蓝牙全自动音频延迟补偿：无需任何手动校准开关，实时感知 AVAudioSession 输出路由与系统实测 outputLatency（并辅以 AirPlay 2 基准兜底与 Spotify Connect 远控守卫），自动平滑对齐 HomePod / 蓝牙耳机真实发声时刻，点击歌词跳转零倒退
 - 精简并自适应多语言的歌词设置项：移除冗余「反向」开关，保留默认 1.5 的「模糊强度」滑块（0.0~4.0 全行程真实动态缩放景深虚化），新增多语言内置兜底（单文件热更新即可自动跟随系统语言）
@@ -233,7 +233,7 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 ### ✨ Unreleased Highlights (Ahead of `v7.5.1.7` → Upcoming `v8.0.0`)
 
 **New Features (Not yet in stable release):**
-- 1:1 Apple Music-style full-screen custom lyrics view: 120Hz native UIKit engine, wide-feathered per-syllable sweep, per-character traveling wave float & micro-scale swell on sustained words with dual-layer soft white bloom, spring cascade scrolling, 3-dot interlude breathing indicator, duet alignment & Metal fluid album-art background
+- 1:1 Apple Music-style full-screen custom lyrics view: 120Hz native UIKit engine faithfully reproducing native iOS lyrics physics (2s damped whole-word & CJK spring rise, coupled critically-damped sustained-word wave with symmetric horizontal breathing & restrained 0.40 soft bloom for >=1s words), silky feathered sweep, spring cascade scrolling, 3-dot interlude breathing indicator, duet alignment & Metal fluid album-art background
 - Zero-flicker takeover for all native fullscreen lyrics entry points, including static/unsynced lyrics rendered in a clean scrollable reading mode over the Apple Music fluid background
 - Zero-config automatic audio output latency compensation for AirPlay (HomePod) and Bluetooth routes with Spotify Connect remote guard
 - Streamlined localized lyrics settings with full-range adjustable Blur Intensity (default 1.5, 0.0–4.0) and built-in localization fallback
