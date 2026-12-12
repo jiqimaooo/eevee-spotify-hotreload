@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试** |
-| **构建时间** | `2026-12-12 14:05:15` |
-| **代码基线** | `7a658e5` |
-| **SHA-256 校验** | `f1ec54b8`（完整：`f1ec54b85dd29e3ce8bca73bae2e72e10dd59309c81819fe523646f5eef27a75`） |
-| **产物大小** | `5.21 MiB`（`5463456` bytes） |
+| **构建时间** | `2026-12-12 14:29:42` |
+| **代码基线** | `54405c4` |
+| **SHA-256 校验** | `3faf816e`（完整：`3faf816e8a898f9d3c94ece915e485373edcbefe053218855e9f02a77f07d4b1`） |
+| **产物大小** | `5.21 MiB`（`5463472` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,9 +37,10 @@
 
 > 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.0`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-12 14:05:15` · 校验 `f1ec54b8`）
+### 🔧 本次构建改动与修复（`2026-12-12 14:29:42` · 校验 `3faf816e`）
 
-- 优化长间奏三点进出过渡与上下行歌词衔接，进入间奏时上方自然顶开并渐显三点，结束时三点先收拢消失再由下方歌词顺滑弹起，消除错落感
+- 修复间奏结束与切行时下方歌词上移瞬间向右抖动的问题
+- 优化歌词行由模糊转为清晰的渐融过渡
 
 ### 🆕 最近的新功能（待发 `v8.0.0`）
 
@@ -50,6 +51,7 @@
 
 ### 🛠️ 本轮累计修复（较正式版 `v7.5.1.7`）
 
+- 修复间奏结束及切行时下方歌词上移瞬间向右抖动与模糊突切的问题
 - 优化长间奏三点进出过渡与上下行歌词衔接，消除进出间奏时的错落感
 - 优化逐词与长音波动动效，消除单词浮动时的画面微抖
 - 修复括号伴唱展开与收起时导致上下两行歌词重叠的问题
@@ -239,6 +241,7 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 - Streamlined localized lyrics settings with adjustable Blur Intensity
 
 **Recent Fixes:**
+- Fixed incoming lyric lines snapping horizontally to the right and abruptly unblurring after interludes or line switches
 - Refined instrumental interlude 3-dot enter/exit transitions and surrounding lyric row choreography
 - Smoothed word float and sustained-note wave animations to eliminate visual jitter
 - Fixed overlapping lyric lines when background harmony vocals expand or collapse
