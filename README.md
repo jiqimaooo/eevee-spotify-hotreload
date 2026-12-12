@@ -23,7 +23,7 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试** |
+| **版本进度** | 正式版 `v8.0.0` → **待发 `v8.0.1` 抢先测试** |
 | **构建时间** | `2026-12-12 15:01:51` |
 | **代码基线** | `78af715` |
 | **SHA-256 校验** | `f8ceb43f`（完整：`f8ceb43f7850b538825eeda13927d486b331c6148e7bb9cbbf52b43919073f90`） |
@@ -35,32 +35,11 @@
 
 ## 最近更新的功能信息（尚未发布至正式 Release）
 
-> 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.0`** 正式发版。
+> 🚀 **待发正式版预览（`v8.0.0` → `v8.0.1`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.1`** 正式发版。
 
 ### 🔧 本次构建改动与修复（`2026-12-12 15:01:51` · 校验 `f8ceb43f`）
 
 - 支持在第三方歌词源查不到歌曲时自动接入 Spotify 原生歌词，统一进入 Apple Music 风格自定义歌词页
-
-### 🆕 最近的新功能（待发 `v8.0.0`）
-
-- 全新 Apple Music 风格沉浸式歌词页：支持逐词丝滑扫光、长音单词自然波动与柔和微光、波浪级联滚动、长间奏三点呼吸动画、对唱右对齐、括号伴唱自动展开与收起，以及动态封面流光背景
-- 统一全入口歌词体验：点击歌词胶囊、歌词卡片正文、放大按钮或播放页内嵌歌词均可无缝进入自定义歌词页，支持第三方源查不到时自动接入 Spotify 原生歌词，无时间轴纯文本也自动切换清晰自由滚动阅读
-- HomePod 与蓝牙音频自动歌词同步：连接 HomePod 或蓝牙耳机时自动对齐歌词与实际发声节奏，无需手动调整延迟
-- 精简并自适应多语言的歌词设置项：移除冗余「反向」开关，保留可调「模糊强度」滑块，设置页文案自动跟随系统语言
-
-### 🛠️ 本轮累计修复（较正式版 `v7.5.1.7`）
-
-- 修复间奏结束及切行时下方歌词上移瞬间向右抖动与模糊突切的问题
-- 优化长间奏三点进出过渡与上下行歌词衔接，消除进出间奏时的错落感
-- 优化逐词与长音波动动效，消除单词浮动时的画面微抖
-- 修复括号伴唱展开与收起时导致上下两行歌词重叠的问题
-- 修复无滚动静态歌词在带视频动图背景的歌曲上仍显示旧版半透明歌词页的问题
-- 修复连接 HomePod 播放时歌词进度明显快于实际发声的问题
-- 修复迷你播放器与下方歌单列表重合时的误点穿透问题
-- 修复原生歌词卡片点击与上下滑动页面冲突的问题
-- 修复打开、切换和下拉关闭歌词页时的瞬时闪烁与首帧行距叠压问题
-- 修复点击任意歌词行跳转时跳回歌曲开头播放的问题
-- 修复模糊强度调节不生效以及逐字高亮成排跳动、背底一片泛亮的问题
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
@@ -231,26 +210,6 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 > ⚡ **Fast-Track Dev Testing Channel** for [EeveeSpotifyReincarnated (jiqimaooo's Fork)](https://github.com/jiqimaooo/EeveeSpotifyReincarnated).
 > New UI fixes and tweaks are pushed here immediately as a standalone rootless `EeveeSpotify.dylib` before reaching stable releases. See [**CHANGELOG.md**](CHANGELOG.md) for every hot-reload update's details. For daily stable use, grab the latest `.deb` from [Stable Releases](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest).
 
-### ✨ Unreleased Highlights (Ahead of `v7.5.1.7` → Upcoming `v8.0.0`)
-
-**New Features (Not yet in stable release):**
-- New Apple Music-style full-screen lyrics view with smooth syllable sweep, sustained-word wave & soft glow, cascading scroll, 3-dot interlude indicator, duet alignment, collapsible background vocals, and dynamic fluid artwork background
-- Unified lyrics experience across all entry points, including automatic fallback to Spotify's native lyrics when external providers miss a track, plus clean scrollable reading mode for static lyrics
-- Automatic lyrics sync for HomePod (AirPlay) and Bluetooth audio with zero manual setup
-- Streamlined localized lyrics settings with adjustable Blur Intensity
-
-**Recent Fixes:**
-- Fixed incoming lyric lines snapping horizontally to the right and abruptly unblurring after interludes or line switches
-- Refined instrumental interlude 3-dot enter/exit transitions and surrounding lyric row choreography
-- Smoothed word float and sustained-note wave animations to eliminate visual jitter
-- Fixed overlapping lyric lines when background harmony vocals expand or collapse
-- Fixed unsynced lyrics on Canvas tracks falling back to Spotify's translucent lyrics view
-- Fixed lyrics running ahead of audio when playing through HomePod
-- Fixed mini player tap-through onto underlying playlist rows
-- Fixed tap and scroll interference on the native lyrics card
-- Fixed visual flashes when opening, switching, or dismissing the lyrics sheet, and first-frame line overlap
-- Fixed tapping a lyric line restarting playback from 0:00
-- Fixed blur intensity scaling and per-word highlight artifacts
 ### Two Purpose-Built iOS Shortcuts (Zero Re-Sign · SHA-256 Verified · No Token)
 1. **First-Time Setup & Health Check**: [**EeveeSpotify-Setup.shortcut**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut)
    - Run once for initial setup (or anytime to diagnose missing/misplaced files).
