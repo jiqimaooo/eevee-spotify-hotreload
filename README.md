@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v7.5.1.7` → **待发 `v8.0.0` 抢先测试** |
-| **构建时间** | `2026-12-12 14:29:42` |
-| **代码基线** | `54405c4` |
-| **SHA-256 校验** | `3faf816e`（完整：`3faf816e8a898f9d3c94ece915e485373edcbefe053218855e9f02a77f07d4b1`） |
-| **产物大小** | `5.21 MiB`（`5463472` bytes） |
+| **构建时间** | `2026-12-12 15:01:51` |
+| **代码基线** | `78af715` |
+| **SHA-256 校验** | `f8ceb43f`（完整：`f8ceb43f7850b538825eeda13927d486b331c6148e7bb9cbbf52b43919073f90`） |
+| **产物大小** | `5.23 MiB`（`5480192` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,15 +37,14 @@
 
 > 🚀 **待发正式版预览（`v7.5.1.7` → `v8.0.0`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.0`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-12 14:29:42` · 校验 `3faf816e`）
+### 🔧 本次构建改动与修复（`2026-12-12 15:01:51` · 校验 `f8ceb43f`）
 
-- 修复间奏结束与切行时下方歌词上移瞬间向右抖动的问题
-- 优化歌词行由模糊转为清晰的渐融过渡
+- 支持在第三方歌词源查不到歌曲时自动接入 Spotify 原生歌词，统一进入 Apple Music 风格自定义歌词页
 
 ### 🆕 最近的新功能（待发 `v8.0.0`）
 
 - 全新 Apple Music 风格沉浸式歌词页：支持逐词丝滑扫光、长音单词自然波动与柔和微光、波浪级联滚动、长间奏三点呼吸动画、对唱右对齐、括号伴唱自动展开与收起，以及动态封面流光背景
-- 统一全入口歌词体验：点击歌词胶囊、歌词卡片正文、放大按钮或播放页内嵌歌词均可无缝进入自定义歌词页，无时间轴的纯文本歌词也自动支持清晰自由滚动阅读
+- 统一全入口歌词体验：点击歌词胶囊、歌词卡片正文、放大按钮或播放页内嵌歌词均可无缝进入自定义歌词页，支持第三方源查不到时自动接入 Spotify 原生歌词，无时间轴纯文本也自动切换清晰自由滚动阅读
 - HomePod 与蓝牙音频自动歌词同步：连接 HomePod 或蓝牙耳机时自动对齐歌词与实际发声节奏，无需手动调整延迟
 - 精简并自适应多语言的歌词设置项：移除冗余「反向」开关，保留可调「模糊强度」滑块，设置页文案自动跟随系统语言
 
@@ -236,7 +235,7 @@ GitHub Release 下载会 302 跳转到 `release-assets.githubusercontent.com` / 
 
 **New Features (Not yet in stable release):**
 - New Apple Music-style full-screen lyrics view with smooth syllable sweep, sustained-word wave & soft glow, cascading scroll, 3-dot interlude indicator, duet alignment, collapsible background vocals, and dynamic fluid artwork background
-- Unified lyrics experience across all entry points, including clean scrollable reading mode for static/unsynced lyrics
+- Unified lyrics experience across all entry points, including automatic fallback to Spotify's native lyrics when external providers miss a track, plus clean scrollable reading mode for static lyrics
 - Automatic lyrics sync for HomePod (AirPlay) and Bluetooth audio with zero manual setup
 - Streamlined localized lyrics settings with adjustable Blur Intensity
 

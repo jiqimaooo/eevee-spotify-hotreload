@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-12 15:01:51",
+    "baseline": "78af715",
+    "sha256": "f8ceb43f7850b538825eeda13927d486b331c6148e7bb9cbbf52b43919073f90",
+    "short_sha256": "f8ceb43f",
+    "size_bytes": 5480192,
+    "size_mib": "5.23",
+    "changes": [
+      "支持在第三方歌词源查不到歌曲时自动接入 Spotify 原生歌词，统一进入 Apple Music 风格自定义歌词页"
+    ]
+  },
+  {
     "time": "2026-12-12 14:29:42",
     "baseline": "54405c4",
     "sha256": "3faf816e8a898f9d3c94ece915e485373edcbefe053218855e9f02a77f07d4b1",
