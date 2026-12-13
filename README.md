@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v8.0.0` → **待发 `v8.0.1` 抢先测试** |
-| **构建时间** | `2026-12-12 21:40:05` |
+| **构建时间** | `2026-12-13 12:45:26` |
 | **代码基线** | `b7c3a1b+未提交测试改动` |
-| **SHA-256 校验** | `57650f92`（完整：`57650f92e79b9c4ff3db9cab30de0d24bc6e8ffde4bfb49905d9a79ed300b8b1`） |
-| **产物大小** | `5.28 MiB`（`5532304` bytes） |
+| **SHA-256 校验** | `d3e5b022`（完整：`d3e5b02221afec6c29fb59fd85e3f7a7d92f3a2bf28b5f0ab59613a3c27420a5`） |
+| **产物大小** | `5.28 MiB`（`5532320` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,13 +37,9 @@
 
 > 🚀 **待发正式版预览（`v8.0.0` → `v8.0.1`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.1`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-12 21:40:05` · 校验 `57650f92`）
+### 🔧 本次构建改动与修复（`2026-12-13 12:45:26` · 校验 `d3e5b022`）
 
-- 补全均衡器等设置页简繁中文翻译
-- 修复全屏歌词切后台闪退与长期听歌内存上涨问题
-- 修复连接 HomePod 或蓝牙设备时歌词同步延迟失效的问题
-- 修复点击歌词跳转进度偶尔失效或异常的问题
-- 修复多项网络、播放、主题切换与稳定性隐患
+- 修复浅色模式下设置首页提示卡片、参与者及开发者说明白字不可见的问题
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
