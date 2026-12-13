@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-13 16:56:08",
+    "baseline": "b7c3a1b+未提交测试改动",
+    "sha256": "8644d8af7d372f13dcbae651f860b0e2b701cc7c2abc2abbb3f471a8c7bd95af",
+    "short_sha256": "8644d8af",
+    "size_bytes": 5549520,
+    "size_mib": "5.29",
+    "changes": [
+      "修复设置页检查更新偶发卡住并指向本仓库发布页"
+    ]
+  },
+  {
     "time": "2026-12-13 16:19:36",
     "baseline": "b7c3a1b+未提交测试改动",
     "sha256": "f4078383136c30946db5a480030e65b9c2c4e2883469b6d5daced34ad45ff868",
