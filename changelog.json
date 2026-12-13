@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-13 13:01:40",
+    "baseline": "b7c3a1b+未提交测试改动",
+    "sha256": "6f99163e591a94a71294fcdfedd8d1d1c2227c7a31ec36be8e4c9b4d37e240c4",
+    "short_sha256": "6f99163e",
+    "size_bytes": 5532320,
+    "size_mib": "5.28",
+    "changes": [
+      "优化 iPad 分栏窄屏底栏，放不下时自动仅显示图标"
+    ]
+  },
+  {
     "time": "2026-12-13 12:45:26",
     "baseline": "b7c3a1b+未提交测试改动",
     "sha256": "d3e5b02221afec6c29fb59fd85e3f7a7d92f3a2bf28b5f0ab59613a3c27420a5",

@@ -1,13 +1,13 @@
 {
-  "time": "2026-12-13 12:45:26",
+  "time": "2026-12-13 13:01:40",
   "baseline": "b7c3a1b+未提交测试改动",
-  "sha256": "d3e5b02221afec6c29fb59fd85e3f7a7d92f3a2bf28b5f0ab59613a3c27420a5",
-  "short_sha256": "d3e5b022",
+  "sha256": "6f99163e591a94a71294fcdfedd8d1d1c2227c7a31ec36be8e4c9b4d37e240c4",
+  "short_sha256": "6f99163e",
   "size_bytes": 5532320,
   "size_mib": "5.28",
-  "note": "\n· 修复浅色模式下设置首页提示卡片、参与者及开发者说明白字不可见的问题",
+  "note": "\n· 优化 iPad 分栏窄屏底栏，放不下时自动仅显示图标",
   "changes": [
-    "修复浅色模式下设置首页提示卡片、参与者及开发者说明白字不可见的问题"
+    "优化 iPad 分栏窄屏底栏，放不下时自动仅显示图标"
   ],
   "init_deps_sha256": "6b2a441c60767699c0e0b1dfa34825e2ea86e72ba9bbd770703fce80f0c0cb93",
   "init_deps_size_bytes": 1950644,
