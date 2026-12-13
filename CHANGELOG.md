@@ -3,13 +3,22 @@
 > 记录每一次推送到 `jiqimaooo/eevee-spotify-hotreload` 热更新测试通道的构建改动，方便测试同学核对**构建时间**、**SHA-256 校验码**以及**本次重点验证内容**。
 > 返回测试指南与快捷指令教程：[README.md](README.md) · 问题反馈：[主仓库 Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues)
 
-## ✨ 本轮待发正式版抢先总览（`v8.0.0` → `v8.0.1-dev` · 共 `0` 次未发版迭代）
+## ✨ 本轮待发正式版抢先总览（`v8.0.1` → `v8.0.2-dev` · 共 `0` 次未发版迭代）
 
-> 当前主仓库正式版为 [**`v8.0.0`**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest)，以下新功能与修复**尚未发布到正式 Release**，将待验收稳定后随 **`v8.0.1`** 正式发布。
+> 当前主仓库正式版为 [**`v8.0.1`**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest)，以下新功能与修复**尚未发布到正式 Release**，将待验收稳定后随 **`v8.0.2`** 正式发布。
 
 ---
 
-## 2026-12-13 16:56:08 · `8644d8af` `最新 / Latest`
+## 2026-12-13 22:27:57 · `c834c469` `最新 / Latest`
+
+- **代码基线**：`f93fc09`
+- **产物大小**：`5.41 MiB`（`5668336` bytes）
+- **SHA-256**：`c834c4697bf7e52375a6df565dcc2cf26e5b40625d708e7efa1cd55e5a3b03c4`
+- **改动说明**：
+  - 新增全屏歌词人工精校双语翻译
+  - 新增轻触浮现与自动隐藏的「译」字切换按钮
+
+## 2026-12-13 16:56:08 · `8644d8af`
 
 - **代码基线**：`b7c3a1b+未提交测试改动`
 - **产物大小**：`5.29 MiB`（`5549520` bytes）
