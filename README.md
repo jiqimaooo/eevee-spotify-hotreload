@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v8.0.1` → **待发 `v8.0.2` 抢先测试** |
-| **构建时间** | `2026-12-13 22:56:46` |
-| **代码基线** | `0af3154` |
-| **SHA-256 校验** | `a0610e9f`（完整：`a0610e9fcb9059ca411457b6ff84bf3a74f7935449ced149ecbd55a45996a0c5`） |
-| **产物大小** | `5.41 MiB`（`5668336` bytes） |
+| **构建时间** | `2026-12-13 23:02:31` |
+| **代码基线** | `30da1da` |
+| **SHA-256 校验** | `0b9429a9`（完整：`0b9429a9503da7d16ca23f3c8c92ddc6d62982cbe4efef2de655241d1ebabeff`） |
+| **产物大小** | `5.41 MiB`（`5668352` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,9 +37,9 @@
 
 > 🚀 **待发正式版预览（`v8.0.1` → `v8.0.2`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.2`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-13 22:56:46` · 校验 `a0610e9f`）
+### 🔧 本次构建改动与修复（`2026-12-13 23:02:31` · 校验 `0b9429a9`）
 
-- 升级全屏歌词「译」字按钮与轻提示为原生液态玻璃样式
+- 全屏歌词翻译按钮保持纯通透液态玻璃，支持「译」与「原」随状态切换
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
