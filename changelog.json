@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-13 22:56:46",
+    "baseline": "0af3154",
+    "sha256": "a0610e9fcb9059ca411457b6ff84bf3a74f7935449ced149ecbd55a45996a0c5",
+    "short_sha256": "a0610e9f",
+    "size_bytes": 5668336,
+    "size_mib": "5.41",
+    "changes": [
+      "升级全屏歌词「译」字按钮与轻提示为原生液态玻璃样式"
+    ]
+  },
+  {
     "time": "2026-12-13 22:51:14",
     "baseline": "5353966",
     "sha256": "ed36fab03ee3b52292bbc467ad57b177198fd60f65b61d5fbff75fde1695df5d",
