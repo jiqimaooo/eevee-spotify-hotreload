@@ -1,14 +1,13 @@
 {
-  "time": "2026-12-13 22:27:57",
-  "baseline": "f93fc09",
-  "sha256": "c834c4697bf7e52375a6df565dcc2cf26e5b40625d708e7efa1cd55e5a3b03c4",
-  "short_sha256": "c834c469",
+  "time": "2026-12-13 22:51:14",
+  "baseline": "5353966",
+  "sha256": "ed36fab03ee3b52292bbc467ad57b177198fd60f65b61d5fbff75fde1695df5d",
+  "short_sha256": "ed36fab0",
   "size_bytes": 5668336,
   "size_mib": "5.41",
-  "note": "\n· 新增全屏歌词人工精校双语翻译\n· 新增轻触浮现与自动隐藏的「译」字切换按钮",
+  "note": "\n· 修复简体中文系统下歌词译文偶发显示为繁体的问题",
   "changes": [
-    "新增全屏歌词人工精校双语翻译",
-    "新增轻触浮现与自动隐藏的「译」字切换按钮"
+    "修复简体中文系统下歌词译文偶发显示为繁体的问题"
   ],
   "init_deps_sha256": "6b2a441c60767699c0e0b1dfa34825e2ea86e72ba9bbd770703fce80f0c0cb93",
   "init_deps_size_bytes": 1950644,
