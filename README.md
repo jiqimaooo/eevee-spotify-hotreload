@@ -24,9 +24,9 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v8.0.0` → **待发 `v8.0.1` 抢先测试** |
-| **构建时间** | `2026-12-13 15:15:19` |
+| **构建时间** | `2026-12-13 16:19:36` |
 | **代码基线** | `b7c3a1b+未提交测试改动` |
-| **SHA-256 校验** | `9d02ae0e`（完整：`9d02ae0e4cd05b8813907939b125e4eb6167f41549960f929315363a30674e52`） |
+| **SHA-256 校验** | `f4078383`（完整：`f4078383136c30946db5a480030e65b9c2c4e2883469b6d5daced34ad45ff868`） |
 | **产物大小** | `5.28 MiB`（`5531904` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
@@ -37,12 +37,9 @@
 
 > 🚀 **待发正式版预览（`v8.0.0` → `v8.0.1`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.1`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-13 15:15:19` · 校验 `9d02ae0e`）
+### 🔧 本次构建改动与修复（`2026-12-13 16:19:36` · 校验 `f4078383`）
 
-- 修复浅色模式下歌曲分享面板发白与深色推荐卡片按钮偏暗的问题
-- 修复 SponsorBlock 上报与高级重置页面的计数异常与潜在闪退
-- 优化 iPad 首页底栏在并排迷你播放器时继续显示文字，仅在更窄分栏时切为纯图标
-- 优化设置页提示标点与参与者按钮点击区域
+- 优化 SponsorBlock 高级设置中重置弹窗在 iPad 上的显示位置
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
