@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-14 10:23:29",
+    "baseline": "ec5f46a",
+    "sha256": "bd49ca8b936e75c6cd0cdfef13db21154410daa8a75e5763a52a06ef738a1c18",
+    "short_sha256": "bd49ca8b",
+    "size_bytes": 5668400,
+    "size_mib": "5.41",
+    "changes": [
+      "修复部分歌曲开头演职员信息误占首句歌词翻译的问题"
+    ]
+  },
+  {
     "time": "2026-12-14 09:56:39",
     "baseline": "430c5cb",
     "sha256": "f921834280334195e46a90efa05d39366a2bd538e0152583f1be25ffc3d9d566",
