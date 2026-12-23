@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-24 00:18:26",
+    "baseline": "919ab31",
+    "sha256": "5c35b7aa9ddfad64738cad18dfef7d1c3989766d957bf6ca807e348cf43c2ebd",
+    "short_sha256": "5c35b7aa",
+    "size_bytes": 5956224,
+    "size_mib": "5.68",
+    "changes": [
+      "缩紧打开歌词时顶部专辑栏与首行歌词之间的留白间距，操作栏隐藏后再平滑舒展至全屏位置"
+    ]
+  },
+  {
     "time": "2026-12-23 23:54:48",
     "baseline": "dd2d669",
     "sha256": "dc355d0389267b38da4ef5252b0461a5de890e9b59d871aad00cb63370dfedab",

@@ -24,9 +24,9 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v8.1.0` → **待发 `v8.1.1` 抢先测试** |
-| **构建时间** | `2026-12-23 23:54:48` |
-| **代码基线** | `dd2d669` |
-| **SHA-256 校验** | `dc355d03`（完整：`dc355d0389267b38da4ef5252b0461a5de890e9b59d871aad00cb63370dfedab`） |
+| **构建时间** | `2026-12-24 00:18:26` |
+| **代码基线** | `919ab31` |
+| **SHA-256 校验** | `5c35b7aa`（完整：`5c35b7aa9ddfad64738cad18dfef7d1c3989766d957bf6ca807e348cf43c2ebd`） |
 | **产物大小** | `5.68 MiB`（`5956224` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
@@ -37,9 +37,9 @@
 
 > 🚀 **待发正式版预览（`v8.1.0` → `v8.1.1`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.1.1`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-23 23:54:48` · 校验 `dc355d03`）
+### 🔧 本次构建改动与修复（`2026-12-24 00:18:26` · 校验 `5c35b7aa`）
 
-- 优化进入歌词页及上下操作栏显隐时的过渡效果：有操作栏时歌词严格停留在顶部专辑信息下方、绝不重叠或截断，待顶部图片隐藏后再自然展开全屏
+- 缩紧打开歌词时顶部专辑栏与首行歌词之间的留白间距，操作栏隐藏后再平滑舒展至全屏位置
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
