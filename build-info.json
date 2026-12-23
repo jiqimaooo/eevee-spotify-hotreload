@@ -1,20 +1,21 @@
 {
-  "time": "2026-12-14 10:23:29",
-  "baseline": "ec5f46a",
-  "sha256": "bd49ca8b936e75c6cd0cdfef13db21154410daa8a75e5763a52a06ef738a1c18",
-  "short_sha256": "bd49ca8b",
-  "size_bytes": 5668400,
-  "size_mib": "5.41",
-  "note": "\n· 修复部分歌曲开头演职员信息误占首句歌词翻译的问题",
+  "time": "2026-12-23 22:33:37",
+  "baseline": "e4d4201",
+  "sha256": "e56e7271fe271d3fcfe393cb9ea11855680dec0840157572afc3c67686e0ea29",
+  "short_sha256": "e56e7271",
+  "size_bytes": 5854384,
+  "size_mib": "5.58",
+  "note": "\n· 新增 Apple Music 风格沉浸式播放页，支持与全屏双语歌词无缝一镜到底切换\n· 播放页内置喜欢收藏、随机与循环、弹性进度与音量滑条、输出设备切换、均衡器、倍速音调与睡眠定时，并支持在播放器设置一键开关或随时切回原版播放页",
   "changes": [
-    "修复部分歌曲开头演职员信息误占首句歌词翻译的问题"
+    "新增 Apple Music 风格沉浸式播放页，支持与全屏双语歌词无缝一镜到底切换",
+    "播放页内置喜欢收藏、随机与循环、弹性进度与音量滑条、输出设备切换、均衡器、倍速音调与睡眠定时，并支持在播放器设置一键开关或随时切回原版播放页"
   ],
   "init_deps_sha256": "6b2a441c60767699c0e0b1dfa34825e2ea86e72ba9bbd770703fce80f0c0cb93",
   "init_deps_size_bytes": 1950644,
   "init_deps_url": "https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip",
   "unreleased": {
-    "stable_release": "v8.0.1",
-    "next_release": "v8.0.2",
+    "stable_release": "v8.1.0",
+    "next_release": "v8.1.1",
     "builds_count": 0,
     "new_features": [],
     "recent_fixes": []

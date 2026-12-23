@@ -3,13 +3,22 @@
 > 记录每一次推送到 `jiqimaooo/eevee-spotify-hotreload` 热更新测试通道的构建改动，方便测试同学核对**构建时间**、**SHA-256 校验码**以及**本次重点验证内容**。
 > 返回测试指南与快捷指令教程：[README.md](README.md) · 问题反馈：[主仓库 Issues](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/issues)
 
-## ✨ 本轮待发正式版抢先总览（`v8.0.1` → `v8.0.2-dev` · 共 `0` 次未发版迭代）
+## ✨ 本轮待发正式版抢先总览（`v8.1.0` → `v8.1.1-dev` · 共 `0` 次未发版迭代）
 
-> 当前主仓库正式版为 [**`v8.0.1`**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest)，以下新功能与修复**尚未发布到正式 Release**，将待验收稳定后随 **`v8.0.2`** 正式发布。
+> 当前主仓库正式版为 [**`v8.1.0`**](https://github.com/jiqimaooo/EeveeSpotifyReincarnated/releases/latest)，以下新功能与修复**尚未发布到正式 Release**，将待验收稳定后随 **`v8.1.1`** 正式发布。
 
 ---
 
-## 2026-12-14 10:23:29 · `bd49ca8b` `最新 / Latest`
+## 2026-12-23 22:33:37 · `e56e7271` `最新 / Latest`
+
+- **代码基线**：`e4d4201`
+- **产物大小**：`5.58 MiB`（`5854384` bytes）
+- **SHA-256**：`e56e7271fe271d3fcfe393cb9ea11855680dec0840157572afc3c67686e0ea29`
+- **改动说明**：
+  - 新增 Apple Music 风格沉浸式播放页，支持与全屏双语歌词无缝一镜到底切换
+  - 播放页内置喜欢收藏、随机与循环、弹性进度与音量滑条、输出设备切换、均衡器、倍速音调与睡眠定时，并支持在播放器设置一键开关或随时切回原版播放页
+
+## 2026-12-14 10:23:29 · `bd49ca8b`
 
 - **代码基线**：`ec5f46a`
 - **产物大小**：`5.41 MiB`（`5668400` bytes）

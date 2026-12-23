@@ -23,11 +23,11 @@
 
 | 项目 | 值 |
 | :--- | :--- |
-| **版本进度** | 正式版 `v8.0.1` → **待发 `v8.0.2` 抢先测试** |
-| **构建时间** | `2026-12-14 10:23:29` |
-| **代码基线** | `ec5f46a` |
-| **SHA-256 校验** | `bd49ca8b`（完整：`bd49ca8b936e75c6cd0cdfef13db21154410daa8a75e5763a52a06ef738a1c18`） |
-| **产物大小** | `5.41 MiB`（`5668400` bytes） |
+| **版本进度** | 正式版 `v8.1.0` → **待发 `v8.1.1` 抢先测试** |
+| **构建时间** | `2026-12-23 22:33:37` |
+| **代码基线** | `e4d4201` |
+| **SHA-256 校验** | `e56e7271`（完整：`e56e7271fe271d3fcfe393cb9ea11855680dec0840157572afc3c67686e0ea29`） |
+| **产物大小** | `5.58 MiB`（`5854384` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -35,11 +35,12 @@
 
 ## 最近更新的功能信息（尚未发布至正式 Release）
 
-> 🚀 **待发正式版预览（`v8.0.1` → `v8.0.2`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.0.2`** 正式发版。
+> 🚀 **待发正式版预览（`v8.1.0` → `v8.1.1`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.1.1`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-14 10:23:29` · 校验 `bd49ca8b`）
+### 🔧 本次构建改动与修复（`2026-12-23 22:33:37` · 校验 `e56e7271`）
 
-- 修复部分歌曲开头演职员信息误占首句歌词翻译的问题
+- 新增 Apple Music 风格沉浸式播放页，支持与全屏双语歌词无缝一镜到底切换
+- 播放页内置喜欢收藏、随机与循环、弹性进度与音量滑条、输出设备切换、均衡器、倍速音调与睡眠定时，并支持在播放器设置一键开关或随时切回原版播放页
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 
