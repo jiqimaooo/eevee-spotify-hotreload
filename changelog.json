@@ -1,5 +1,17 @@
 [
   {
+    "time": "2026-12-23 23:46:35",
+    "baseline": "50b3eb7",
+    "sha256": "de3a83bdf9e403da9965dba9f38daa010c66c1266a42b13d03c87754ba1286da",
+    "short_sha256": "de3a83bd",
+    "size_bytes": 5956128,
+    "size_mib": "5.68",
+    "changes": [
+      "修复切换歌词时画面上下闪动与首帧跳行的问题",
+      "优化歌词页上下边缘渐变过渡，避免顶部封面与歌词重叠"
+    ]
+  },
+  {
     "time": "2026-12-23 23:25:18",
     "baseline": "03c90b9",
     "sha256": "76ffcec661ff8a8f378e2199d9e46fa74a5646ea26cdccd413c821c4e48e5bc6",
