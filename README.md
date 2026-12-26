@@ -24,10 +24,10 @@
 | 项目 | 值 |
 | :--- | :--- |
 | **版本进度** | 正式版 `v8.1.0` → **待发 `v8.1.1` 抢先测试** |
-| **构建时间** | `2026-12-26 09:10:14` |
-| **代码基线** | `15e3db0` |
-| **SHA-256 校验** | `454e911e`（完整：`454e911e944cc6d49ff2bcc02fd351828386e825ee65eb5f57672d631a8a099f`） |
-| **产物大小** | `5.71 MiB`（`5990672` bytes） |
+| **构建时间** | `2026-12-26 13:23:31` |
+| **代码基线** | `faf19cd` |
+| **SHA-256 校验** | `2b3b3688`（完整：`2b3b3688a0ef5d2f67a87948299de519ebb03474eaa848a92476c6dedd3677a8`） |
+| **产物大小** | `5.71 MiB`（`5990688` bytes） |
 | **一键快捷指令** | [**① 首次一键安装与体检 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-Setup.shortcut) · [**② 日常 2 秒热更新 (.shortcut)**](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify-HotReload.shortcut) |
 | **单文件直链** | [EeveeSpotify.dylib](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/EeveeSpotify.dylib) · [InitDeps.zip (首次依赖包)](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/InitDeps.zip) · [build-info.json](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.json) · [build-info.txt](https://github.com/jiqimaooo/eevee-spotify-hotreload/releases/download/latest/build-info.txt) |
 
@@ -37,10 +37,9 @@
 
 > 🚀 **待发正式版预览（`v8.1.0` → `v8.1.1`）**：以下新功能与修复均尚未发布至主仓库正式 Release，验收稳定后将随 **`v8.1.1`** 正式发版。
 
-### 🔧 本次构建改动与修复（`2026-12-26 09:10:14` · 校验 `454e911e`）
+### 🔧 本次构建改动与修复（`2026-12-26 13:23:31` · 校验 `2b3b3688`）
 
-- 修复播放页及待播列表的随机播放与循环播放按钮点击无反应问题
-- 扩大按钮点击区域并升级选中高亮与切换状态提示
+- 移除主播放页随机与循环按钮，保留在待播列表右上角切换，界面更简洁对齐 Apple Music
 
 > 📋 查看完整历史更新记录与详细校验值：[**CHANGELOG.md**](CHANGELOG.md)
 

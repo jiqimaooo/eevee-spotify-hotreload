@@ -1,5 +1,16 @@
 [
   {
+    "time": "2026-12-26 13:23:31",
+    "baseline": "faf19cd",
+    "sha256": "2b3b3688a0ef5d2f67a87948299de519ebb03474eaa848a92476c6dedd3677a8",
+    "short_sha256": "2b3b3688",
+    "size_bytes": 5990688,
+    "size_mib": "5.71",
+    "changes": [
+      "移除主播放页随机与循环按钮，保留在待播列表右上角切换，界面更简洁对齐 Apple Music"
+    ]
+  },
+  {
     "time": "2026-12-26 09:10:14",
     "baseline": "15e3db0",
     "sha256": "454e911e944cc6d49ff2bcc02fd351828386e825ee65eb5f57672d631a8a099f",
